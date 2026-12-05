@@ -1,0 +1,231 @@
+/*
+ * «Bitmap grotesk». Loud, retro, square: a paper page, cards as old desktop windows with a 2px ink frame and
+ * a grey title bar, square ink buttons in mono capitals that turn coral under the pointer, tight grotesk
+ * headings, monospace for data and labels. Pairs with the website style `bitmap-grotesk`.
+ */
+[data-app-theme="bitmap-grotesk"] {
+  /* Surfaces and ink */
+  --color-white: #fbfaf6;
+  --color-app-bg: #fbfaf6;
+  --color-app-plane: #f5f3ec;
+  --color-app-hover: #f2f1ed;
+  --color-app-button: #e2dfd5;
+  --color-app-foreground: #191815;
+  --color-app-ink-muted: #48463e;
+  --color-app-ink-soft: #99968d;
+  --color-app-muted: #6f6b60;
+  --color-app-edge: #cfcbbf;
+  --color-app-rule: #191815;
+  --color-app-input-edge: #191815;
+  --color-app-primary: #191815;
+  --color-app-primary-ink: #f5f3ec;
+  --color-app-accent: #ff8552;
+
+  /* Status and notices */
+  --color-app-ok: #2f9e5b;
+  --color-app-warn: #dfa02e;
+  --color-app-danger-soft: #d8452b;
+  --color-app-info: #fbece2;
+  --color-app-navy: #9b5132;
+  --color-app-tab-active: #fce3d5;
+  --color-app-notice-info: #fbece2;
+  --color-app-notice-warn: #f7ecd6;
+  --color-app-notice-danger: #f7e4de;
+  --color-app-notice-ok: #e3efe3;
+  --color-app-warn-ink: #8a5a00;
+  --color-app-danger-ink: #b3341d;
+  --color-app-ok-ink: #1f6b3f;
+  --color-app-admin: #191815;
+  --color-app-admin-ink: #f5f3ec;
+
+  /* Shape */
+  --radius-app-md: 0px;
+  --radius-app-lg: 0px;
+  --radius-app-xl: 0px;
+  --radius-app-pill: 0px;
+  --radius-app-card: 0px;
+  --radius-app-box: 0px;
+  --radius-app-chip: 0px;
+  --t-field-radius: 0px;
+
+  /* Type */
+  --font-sans: "Onest", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Onest", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-weight: 600;
+  --t-heading-tracking: -0.035em;
+  --t-title-size: 28px;
+  --t-title-sm-size: 19px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --t-label-case: uppercase;
+  --t-label-tracking: 0.04em;
+
+  /* Depth */
+  --t-card-edge: #191815;
+  --t-card-shadow: 0 0 0 1px #191815;
+  --t-menu-edge: #191815;
+  --t-menu-shadow: 0 0 0 1px #191815;
+
+  /* Buttons */
+  --t-btn-case: uppercase;
+  --t-btn-tracking: 0.04em;
+  --t-btn-weight: 500;
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: #ff8552;
+  --t-ghost-edge: #191815;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: #fbfaf6;
+  --t-row-btn-shadow: inset 0 0 0 1px #191815;
+  --t-switch-on: #ff8552;
+  --t-switch-knob: #ffffff;
+  --t-danger: #c93a22;
+  --t-danger-ink: #ffffff;
+  --t-danger-shadow: 0 0 #0000;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #ff8552;
+  --t-tab-radius: 0px;
+  --t-tab-track: #e2dfd5;
+  --t-tab-on: #191815;
+  --t-tab-on-ink: #f5f3ec;
+  --t-tab-on-shadow: 0 0 #0000;
+  --t-chip-ring: 0 0 #0000;
+  --t-chip-ok: #daebdd;
+  --t-chip-ok-ink: #1f6b3f;
+  --t-chip-warn: #f5e8ce;
+  --t-chip-warn-ink: #8a5a00;
+  --t-chip-danger: #f5ddd6;
+  --t-chip-danger-ink: #b3341d;
+  --t-chip-info: #fce7dc;
+  --t-chip-info-ink: #9b5132;
+  --t-notice-ring: inset 0 0 0 1px #191815;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #fbfaf6;
+  --t-rail-edge: #191815;
+  --t-rail-radius: 0px;
+  --t-rail-shadow: 0 0 0 1px #191815;
+  --t-rail-ink: #6f6b60;
+  --t-rail-hover: #f2f1ed;
+  --t-rail-hover-ink: #191815;
+  --t-rail-rule: #191815;
+  --t-rail-item-radius: 0px;
+  --t-rail-active: #191815;
+  --t-rail-active-ink: #f5f3ec;
+  --t-rail-active-shadow: 0 0 #0000;
+  --t-admin-rail-edge: #191815;
+  --t-admin-active: #ff8552;
+  --t-admin-active-ink: #191815;
+  --t-admin-bar-edge: inset 0 -4px 0 #ff8552;
+  --t-admin-badge: #ff8552;
+  --t-admin-badge-ink: #191815;
+}
+
+/* Its dark side (Account → Interface → «Dark theme»). */
+[data-app-theme="bitmap-grotesk"][data-theme="dark"],
+[data-app-theme="bitmap-grotesk"] [data-theme="dark"] {
+  /* Surfaces and ink */
+  --color-white: #211f1a;
+  --color-app-bg: #2c2a24;
+  --color-app-plane: #141310;
+  --color-app-hover: #302e29;
+  --color-app-button: #3d3b35;
+  --color-app-foreground: #f5f3ec;
+  --color-app-ink-muted: #cbc7bd;
+  --color-app-ink-soft: #807b71;
+  --color-app-muted: #a8a396;
+  --color-app-edge: #4a463c;
+  --color-app-rule: #f5f3ec;
+  --color-app-input-edge: #f5f3ec;
+  --color-app-primary: #f5f3ec;
+  --color-app-primary-ink: #141310;
+
+  /* Status and notices */
+  --color-app-ok: #4cc38a;
+  --color-app-warn: #e8b34a;
+  --color-app-danger-soft: #ff7a6b;
+  --color-app-info: #4d3325;
+  --color-app-navy: #ffaa86;
+  --color-app-tab-active: #5f3c2a;
+  --color-app-notice-info: #4d3325;
+  --color-app-notice-warn: #514326;
+  --color-app-notice-danger: #4d312a;
+  --color-app-notice-ok: #2a4030;
+  --color-app-warn-ink: #f2c66a;
+  --color-app-danger-ink: #ff9e8c;
+  --color-app-ok-ink: #7ad49a;
+  --color-app-admin: #000000;
+  --color-app-admin-ink: #ffffff;
+
+  /* Depth */
+  --t-card-edge: #f5f3ec;
+  --t-card-shadow: 0 0 0 1px #f5f3ec;
+  --t-menu-edge: #f5f3ec;
+  --t-menu-shadow: 0 0 0 1px #f5f3ec;
+
+  /* Buttons */
+  --t-ghost-edge: #f5f3ec;
+  --t-row-btn: #211f1a;
+  --t-row-btn-shadow: inset 0 0 0 1px #f5f3ec;
+  --t-danger: #d8452b;
+
+  /* Tabs, pills, notices */
+  --t-tab-track: #3d3b35;
+  --t-tab-on: #f5f3ec;
+  --t-tab-on-ink: #141310;
+  --t-chip-ok: #2b4635;
+  --t-chip-ok-ink: #7ad49a;
+  --t-chip-warn: #594827;
+  --t-chip-warn-ink: #f2c66a;
+  --t-chip-danger: #56352d;
+  --t-chip-danger-ink: #ff9e8c;
+  --t-chip-info: #563727;
+  --t-chip-info-ink: #ffaa86;
+  --t-notice-ring: inset 0 0 0 1px #f5f3ec;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #211f1a;
+  --t-rail-edge: #f5f3ec;
+  --t-rail-shadow: 0 0 0 1px #f5f3ec;
+  --t-rail-ink: #a8a396;
+  --t-rail-hover: #302e29;
+  --t-rail-hover-ink: #f5f3ec;
+  --t-rail-rule: #f5f3ec;
+  --t-rail-active: #f5f3ec;
+  --t-rail-active-ink: #141310;
+  --t-admin-rail-edge: #000000;
+}
+
+/* A card whose title is its first line gets a window's title bar: the title goes into a grey band with an ink
+   rule under it, in mono capitals (not in a card laid out as a row). The offsets undo the padding of the
+   kit's `card`: 20px sides, 18px top. */
+[data-app-theme="bitmap-grotesk"] .app-card:not(.flex, .inline-flex) > .app-title-sm:first-child {
+  margin: -18px -20px 6px;
+  padding: 9px 20px;
+  background: var(--color-app-button);
+  border-bottom: 2px solid var(--color-app-foreground);
+  font-family: var(--t-data-font);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+/* Labels are monospace: buttons, status, table headers and cells, the admin badge. */
+[data-app-theme="bitmap-grotesk"] :is(.app-btn, .app-chip, .app-th, .app-admin-badge, td) {
+  font-family: var(--t-data-font);
+}
+[data-app-theme="bitmap-grotesk"] :is(.app-btn, .app-chip) {
+  font-size: 12px;
+}
+[data-app-theme="bitmap-grotesk"] .app-chip {
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+}
+/* The primary button answers a pointer by turning coral — with ink letters. */
+[data-app-theme="bitmap-grotesk"] .app-btn-primary:hover:not(:disabled) {
+  color: #191815;
+  box-shadow: inset 0 0 0 1px #191815;
+}

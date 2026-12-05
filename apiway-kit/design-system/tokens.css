@@ -1,0 +1,139 @@
+/*
+ * Apiway design system — tokens.
+ *
+ * Taken from the Apiway Email Marketing app (Figma "Email", 2026-09): grey plane, white cards with a
+ * soft shadow, black primary pills, muted secondary ink, Martian Grotesk.
+ *
+ * Tailwind v4: import once in the app's global stylesheet, right after `@import "tailwindcss";`.
+ * Every token becomes a utility: bg-app-plane, text-app-ink-muted, rounded-app-pill, shadow-app-card-soft…
+ * Change the look by changing values HERE, never by hardcoding a colour in a component.
+ */
+
+/* The font file is fonts/martian-grotesk.woff2. In Next.js load it with next/font/local
+   (variable: "--font-martian") — see the starter's app/layout.tsx; other stacks add an @font-face. */
+
+@theme {
+  /* Surfaces */
+  --color-app-bg: #ffffff; /* inputs, menus, dialogs */
+  --color-app-plane: #f3f3f3; /* the page behind the cards */
+  --color-app-hover: #fafafa;
+  --color-app-button: #f0f0f0;
+
+  /* Ink */
+  --color-app-foreground: #000000; /* primary text */
+  --color-app-ink-muted: #494947; /* labels, table headers */
+  --color-app-ink-soft: #8f8f8a; /* placeholders, captions */
+  --color-app-muted: #777777;
+
+  /* The primary action (`btn`) and the accent (the current tab's line, a field in focus). In the Apiway look
+     both are the ink; a theme (themes/) gives them its own colour. They POINT at other tokens, so every scope
+     that changes those (the dark theme below, a theme) says them again. */
+  --color-app-primary: var(--color-app-foreground);
+  --color-app-primary-ink: var(--color-app-bg);
+  --color-app-accent: var(--color-app-foreground);
+
+  /* Lines */
+  --color-app-edge: #eaeaea; /* card and row hairlines */
+  --color-app-rule: #d9d9d9; /* input borders, table rules */
+  --color-app-input-edge: #e5e5e5;
+
+  /* Status — semantic only, never decoration */
+  --color-app-ok: #5dc97b;
+  --color-app-warn: #febd32;
+  --color-app-danger-soft: #fd7e73;
+  --color-app-info: #e0f7fd;
+  --color-app-navy: #191d3a;
+  --color-app-tab-active: #f7d5e3;
+
+  /* The owner's back office (AppShell's `admin`): the dark bar and rail, and what is written on them. */
+  --color-app-admin: #191d3a;
+  --color-app-admin-ink: #ffffff;
+
+  /* Notice — a message from the service (components/Notice.tsx): a soft ground and the ink of its icon. */
+  --color-app-notice-info: #e0f7fd;
+  --color-app-notice-warn: #fff3d1;
+  --color-app-notice-danger: #ffe7e4;
+  --color-app-notice-ok: #e3f6e9;
+  --color-app-warn-ink: #a66a00;
+  --color-app-danger-ink: #c2372b;
+  --color-app-ok-ink: #1f8a45;
+
+  /* Shape */
+  --radius-app-md: 8px;
+  --radius-app-lg: 10px;
+  --radius-app-xl: 12px;
+  --radius-app-pill: 150px; /* buttons, fields, tabs, the rail */
+  --radius-app-card: 20px; /* cards, tables, dialogs */
+  --radius-app-box: 16px; /* notices, multi-line fields */
+  --radius-app-chip: 150px; /* status pills */
+
+  /* Depth — the only shadows allowed */
+  --shadow-app-card-soft: 0 8px 16px rgba(36, 36, 36, 0.04);
+  --shadow-app-card: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-app-menu: 0 8px 16px rgba(36, 36, 36, 0.08);
+  --shadow-app-rail: 0 0 11px rgba(36, 36, 36, 0.08);
+
+  /* Type */
+  --font-sans: var(--font-martian), "Martian Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Motion — use these, never a raw `300ms` / `ease-in-out`. */
+:root {
+  --duration-micro: 80ms;
+  --duration-quick: 150ms;
+  --duration-fast: 250ms;
+  --duration-medium: 350ms;
+  --ease-out: ease-out;
+  --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html,
+body {
+  background: var(--color-app-plane);
+  color: var(--color-app-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/*
+ * Dark theme — for whatever sits inside an element with data-theme="dark" (AppShell's `theme` prop).
+ * Only values change; components stay the same. The kit's surfaces are written `bg-white`, so white
+ * itself is re-pointed here — inside the dark scope never use `text-white` for text on a coloured ground.
+ */
+[data-theme="dark"] {
+  --color-white: #1d1d1f;
+  --color-app-bg: #1d1d1f;
+  --color-app-plane: #111112;
+  --color-app-hover: #262628;
+  --color-app-button: #2c2c2e;
+  --color-app-foreground: #f4f4f2;
+  --color-app-primary: var(--color-app-foreground);
+  --color-app-primary-ink: var(--color-app-bg);
+  --color-app-accent: var(--color-app-foreground);
+  --color-app-ink-muted: #b9b9b3;
+  --color-app-ink-soft: #8f8f8a;
+  --color-app-muted: #a0a0a0;
+  --color-app-edge: #2e2e30;
+  --color-app-rule: #3d3d40;
+  --color-app-input-edge: #3d3d40;
+  --color-app-info: #16323c;
+  --color-app-navy: #cfeefa;
+  --color-app-notice-info: #16323c;
+  --color-app-notice-warn: #3a2f12;
+  --color-app-notice-danger: #40201c;
+  --color-app-notice-ok: #173323;
+  --color-app-warn-ink: #f2c14e;
+  --color-app-danger-ink: #ff9d92;
+  --color-app-ok-ink: #7ddc98;
+  color: var(--color-app-foreground);
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

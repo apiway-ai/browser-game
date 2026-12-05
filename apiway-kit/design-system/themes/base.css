@@ -1,0 +1,289 @@
+/*
+ * What a theme can change beyond the kit's own tokens — written ONCE here, against the `--t-*` values every
+ * theme's tokens.css gives. The hooks (`app-btn`, `app-card`, `app-rail`…) are put on the kit's parts by
+ * ui.ts and components/*; a part written by hand in a page has no hook and only follows the colour, radius
+ * and shadow tokens.
+ *
+ * These rules are outside Tailwind's layers on purpose: they win over the utilities on the same element.
+ */
+
+[data-app-theme] {
+  font-family: var(--font-sans);
+  color: var(--color-app-foreground);
+  letter-spacing: var(--t-body-tracking);
+}
+
+/* Headings ------------------------------------------------------------------------------------------ */
+[data-app-theme] :is(.app-title, .app-title-sm) {
+  font-family: var(--t-heading-font);
+  font-weight: var(--t-heading-weight);
+  letter-spacing: var(--t-heading-tracking);
+}
+[data-app-theme] .app-title {
+  font-size: var(--t-title-size);
+  line-height: 1.2;
+}
+[data-app-theme] .app-title-sm {
+  font-size: var(--t-title-sm-size);
+  line-height: 1.25;
+}
+/* «Data» — ids, emails, addresses, amounts: a theme may set them in its monospace. */
+[data-app-theme] .app-data {
+  font-family: var(--t-data-font);
+}
+/* ponytail: the kit's 12px was sized for Martian Grotesk, a wide face; a theme's narrower text face gets the
+   theme's small size instead. Phones keep 16px in fields (iOS zooms into anything smaller). */
+[data-app-theme] .text-\[12px\] {
+  font-size: var(--t-small-size);
+}
+@media (max-width: 639px) {
+  [data-app-theme] .max-sm\:text-\[16px\] {
+    font-size: 16px;
+  }
+}
+[data-app-theme] .app-th {
+  text-transform: var(--t-label-case);
+  letter-spacing: var(--t-label-tracking);
+}
+
+/* Depth: the kit's three shadows become what the theme says (a hairline ring, a hard offset, nothing). */
+[data-app-theme] :is(.shadow-app-card-soft, .shadow-app-card) {
+  --tw-shadow: 0 0 0 1px var(--t-card-edge);
+}
+[data-app-theme] .shadow-app-menu {
+  --tw-shadow: var(--t-menu-shadow);
+}
+[data-app-theme] .shadow-app-rail {
+  --tw-shadow: var(--t-rail-shadow);
+}
+[data-app-theme] .app-card {
+  border: 1px solid var(--t-card-edge);
+  --tw-shadow: var(--t-card-shadow);
+}
+[data-app-theme] :is(.app-menu, .app-dialog) {
+  border: 1px solid var(--t-menu-edge);
+}
+/* ponytail: cards and notices written by hand with the old literal corners still follow the theme's radius.
+   Remove once no page says rounded-[…px] (use rounded-app-card / -box / -xl / -lg / -md). */
+[data-app-theme] .rounded-\[20px\] {
+  border-radius: var(--radius-app-card);
+}
+[data-app-theme] .rounded-\[16px\] {
+  border-radius: var(--radius-app-box);
+}
+[data-app-theme] :is(.rounded-\[14px\], .rounded-\[12px\]) {
+  border-radius: var(--radius-app-xl);
+}
+[data-app-theme] .rounded-\[10px\] {
+  border-radius: var(--radius-app-lg);
+}
+[data-app-theme] :is(.rounded-\[8px\], .rounded-\[6px\]) {
+  border-radius: var(--radius-app-md);
+}
+
+/* Buttons ------------------------------------------------------------------------------------------- */
+[data-app-theme] .app-btn {
+  text-transform: var(--t-btn-case);
+  letter-spacing: var(--t-btn-tracking);
+  font-weight: var(--t-btn-weight);
+}
+[data-app-theme] .app-btn-primary {
+  box-shadow: var(--t-btn-shadow);
+  /* Optional: a gradient over the primary colour. */
+  background-image: var(--t-btn-image, none);
+}
+[data-app-theme] .app-btn-primary:hover:not(:disabled) {
+  opacity: 1;
+  background: var(--t-btn-hover);
+}
+[data-app-theme] .app-btn-ghost {
+  border-color: var(--t-ghost-edge);
+  box-shadow: var(--t-ghost-shadow);
+  /* Optional: a theme whose second button is an outline in its action colour says --t-ghost-ink. */
+  color: var(--t-ghost-ink, var(--color-app-foreground));
+}
+/* The white header button has no border of its own — its line is drawn inside, so it is the same size as its neighbours. */
+[data-app-theme] .app-btn-ghost:not(.border) {
+  box-shadow: inset 0 0 0 1px var(--t-ghost-edge), var(--t-ghost-shadow);
+}
+[data-app-theme] .app-btn-danger {
+  background: var(--t-danger);
+  color: var(--t-danger-ink);
+  box-shadow: var(--t-danger-shadow);
+}
+[data-app-theme] .app-btn-row {
+  background: var(--t-row-btn);
+  box-shadow: var(--t-row-btn-shadow);
+}
+[data-app-theme] .app-btn:disabled {
+  box-shadow: none;
+}
+
+/* Fields -------------------------------------------------------------------------------------------- */
+/* Optional: a theme whose fields are not shaped like its buttons says --t-field-radius (a tall field keeps its box corners otherwise). */
+[data-app-theme] .app-input:not(textarea) {
+  border-radius: var(--t-field-radius, var(--radius-app-pill));
+}
+[data-app-theme] textarea.app-input {
+  border-radius: var(--t-field-radius, var(--radius-app-box));
+}
+[data-app-theme] .app-input:is(:focus, :focus-visible, [aria-expanded="true"]) {
+  border-color: var(--color-app-accent);
+  --tw-ring-color: color-mix(in srgb, var(--color-app-accent) 28%, transparent);
+}
+[data-app-theme] :is(input[type="checkbox"], input[type="radio"], progress) {
+  accent-color: var(--color-app-primary);
+}
+[data-app-theme] .app-switch[aria-checked="true"] > .app-switch-track {
+  background: var(--t-switch-on);
+}
+[data-app-theme] .app-switch-track > span {
+  background: var(--t-switch-knob);
+}
+
+/* Tabs ---------------------------------------------------------------------------------------------- */
+[data-app-theme] .app-tab-link[aria-current="page"] {
+  border-color: var(--t-tab-line);
+}
+[data-app-theme] .app-tab-track,
+[data-app-theme] .app-tab-track > * {
+  border-radius: var(--t-tab-radius);
+}
+[data-app-theme] .app-tab-track {
+  background: var(--t-tab-track);
+}
+[data-app-theme] .app-tab-on {
+  background: var(--t-tab-on);
+  color: var(--t-tab-on-ink);
+  box-shadow: var(--t-tab-on-shadow);
+}
+
+/* Status pills and notices -------------------------------------------------------------------------- */
+[data-app-theme] .app-chip {
+  box-shadow: var(--t-chip-ring);
+}
+[data-app-theme] .app-chip[data-tone="ok"] {
+  background: var(--t-chip-ok);
+  color: var(--t-chip-ok-ink);
+}
+[data-app-theme] .app-chip[data-tone="warn"] {
+  background: var(--t-chip-warn);
+  color: var(--t-chip-warn-ink);
+}
+[data-app-theme] .app-chip[data-tone="danger"] {
+  background: var(--t-chip-danger);
+  color: var(--t-chip-danger-ink);
+}
+[data-app-theme] .app-chip[data-tone="info"] {
+  background: var(--t-chip-info);
+  color: var(--t-chip-info-ink);
+}
+[data-app-theme] .app-notice {
+  box-shadow: var(--t-notice-ring);
+}
+
+/* The rail (and the phone's tab bar) ---------------------------------------------------------------- */
+[data-app-theme] .app-rail {
+  border: 1px solid var(--t-rail-edge);
+  border-radius: var(--t-rail-radius);
+}
+[data-app-theme] .app-rail:not([data-rail="admin"]) {
+  background: var(--t-rail-bg);
+}
+[data-app-theme] .app-rail-item {
+  border-radius: var(--t-rail-item-radius);
+}
+[data-app-theme] .app-rail-item:not([data-rail="admin"]) {
+  color: var(--t-rail-ink);
+}
+[data-app-theme] .app-rail-item:not([data-rail="admin"]):hover {
+  background: var(--t-rail-hover);
+  color: var(--t-rail-hover-ink);
+}
+[data-app-theme] .app-rail-rule {
+  background: var(--t-rail-rule);
+}
+/* `:not(#_)` only lifts the rule above the hover rule before it — the current item does not change on hover. */
+[data-app-theme] .app-rail-item[aria-current="page"]:not(#_),
+[data-app-theme] .app-nav-on {
+  background: var(--t-rail-active);
+  color: var(--t-rail-active-ink);
+  --tw-shadow: var(--t-rail-active-shadow);
+  box-shadow: var(--t-rail-active-shadow);
+}
+[data-app-theme] .app-nav-on {
+  border-radius: var(--t-rail-item-radius);
+}
+/* The back office: the rail keeps the admin bar's colour; only its current item is the theme's. */
+[data-app-theme] .app-rail-item[data-rail="admin"][aria-current="page"]:not(#_) {
+  background: var(--t-admin-active);
+  color: var(--t-admin-active-ink);
+}
+[data-app-theme] .app-rail[data-rail="admin"] {
+  border-color: var(--t-admin-rail-edge);
+}
+[data-app-theme] .app-admin-bar {
+  box-shadow: var(--t-admin-bar-edge);
+}
+[data-app-theme] .app-admin-badge {
+  background: var(--t-admin-badge);
+  color: var(--t-admin-badge-ink);
+}
+
+/*
+ * Glass ------------------------------------------------------------------------------------------------
+ * A theme marked `glass: true` in index.ts (AppShell then sets data-app-glass) gets translucent panels: the
+ * panel's own fill goes transparent and a layer BEHIND its content carries the theme's fill and blur.
+ * The blur is on that layer, never on the panel itself: `backdrop-filter` on a panel would make it the
+ * frame of every `position: fixed` thing inside it — a dialog opened from a card would be trapped in the card.
+ * Works on a dark page and on a light one — fill, rim and shadow all come from the theme.
+ * The theme gives: --t-backdrop (two or three soft glows over the page colour, placed in window percentages:
+ * the layer is pinned to the window, so the light is behind the panels along the whole page), --t-glass-fill (cards, the rail), --t-glass-fill-strong (dialogs, menus, the phone's tab bar —
+ * what must not turn into noise), --t-glass-filter (e.g. blur(22px) saturate(170%)), --t-glass-rim (the
+ * light edge — INSET shadows only; a panel's outer shadow is --t-card-shadow / --t-menu-shadow) and --t-glass-solid (the fill where the browser cannot blur).
+ */
+[data-app-glass][data-app-shell] {
+  isolation: isolate;
+}
+/* The light behind the glass is a layer pinned to the WINDOW, not to the page: it never scrolls away, so a
+   card at the bottom of a long page has the same light behind it as one at the top. */
+[data-app-glass][data-app-shell]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--t-backdrop);
+}
+/* The back office's rail keeps the admin bar's solid colour (its icons are drawn for it). */
+[data-app-glass] :is(.app-card, .app-dialog, .app-menu, .app-rail:not([data-rail="admin"]), .app-tabbar) {
+  isolation: isolate;
+  background-color: transparent;
+}
+[data-app-glass] .app-card {
+  position: relative;
+}
+/* Each glass card is its own layer, so a list opened in one would slide UNDER the next card — lift the card in use. */
+[data-app-glass] .app-card:is(:focus-within, :has([aria-expanded="true"])) {
+  z-index: 30;
+}
+[data-app-glass] :is(.app-card, .app-dialog, .app-menu, .app-rail:not([data-rail="admin"]), .app-tabbar)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: var(--t-glass-fill);
+  -webkit-backdrop-filter: var(--t-glass-filter);
+  backdrop-filter: var(--t-glass-filter);
+  box-shadow: var(--t-glass-rim);
+}
+[data-app-glass] :is(.app-dialog, .app-menu, .app-tabbar)::before {
+  background: var(--t-glass-fill-strong);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  [data-app-glass] :is(.app-card, .app-dialog, .app-menu, .app-rail:not([data-rail="admin"]), .app-tabbar)::before {
+    background: var(--t-glass-solid);
+  }
+}

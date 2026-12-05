@@ -1,0 +1,180 @@
+/*
+ * The FIRST version of this look, kept beside the reworked `product-billboard`.
+ * «Product billboard» White cards on a light grey page with no lines and no shadows, a
+ * blue pill button — the only colour that acts, a dark segmented control, tight semibold headings.
+ * Pairs with the website style `product-billboard-2`.
+ */
+[data-app-theme="product-billboard-2"] {
+  /* Surfaces and ink */
+  --color-white: #ffffff;
+  --color-app-bg: #ffffff;
+  --color-app-plane: #f5f5f7;
+  --color-app-hover: #f5f5f7;
+  --color-app-button: #e8e8ed;
+  --color-app-foreground: #1d1d1f;
+  --color-app-ink-muted: #424245;
+  --color-app-ink-soft: #86868b;
+  --color-app-muted: #6e6e73;
+  --color-app-edge: #e8e8ed;
+  --color-app-rule: #d2d2d7;
+  --color-app-input-edge: #d2d2d7;
+  --color-app-primary: #0071e3;
+  --color-app-primary-ink: #ffffff;
+  --color-app-accent: #0066cc;
+
+  /* Status and notices */
+  --color-app-ok: #2aa84a;
+  --color-app-warn: #f0a020;
+  --color-app-danger-soft: #e30000;
+  --color-app-info: #e3f0ff;
+  --color-app-navy: #0066cc;
+  --color-app-tab-active: #ece8ff;
+  --color-app-notice-info: #e8f2ff;
+  --color-app-notice-warn: #fff4d9;
+  --color-app-notice-danger: #ffe9e9;
+  --color-app-notice-ok: #e6f6ea;
+  --color-app-warn-ink: #8a5a00;
+  --color-app-danger-ink: #c30000;
+  --color-app-ok-ink: #157a35;
+  --color-app-admin: #161617;
+  --color-app-admin-ink: #f5f5f7;
+
+  /* Shape: pills and generous corners */
+  --radius-app-md: 8px;
+  --radius-app-lg: 10px;
+  --radius-app-xl: 12px;
+  --radius-app-pill: 999px;
+  --radius-app-card: 18px;
+  --radius-app-box: 14px;
+  --radius-app-chip: 999px;
+  --t-field-radius: 12px;
+
+  /* Type */
+  --font-sans: "Inter", -apple-system, "SF Pro Text", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  --t-heading-font: "Inter", -apple-system, "SF Pro Display", ui-sans-serif, system-ui, sans-serif;
+  --t-heading-weight: 600;
+  --t-heading-tracking: -0.025em;
+  --t-title-size: 24px;
+  --t-title-sm-size: 19px;
+  --t-small-size: 13px;
+  --t-body-tracking: -0.01em;
+  --t-data-font: inherit;
+  --t-label-case: none;
+  --t-label-tracking: normal;
+
+  /* Depth: none — white on grey is the separation; a soft shadow only under what floats */
+  --t-card-edge: transparent;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: rgba(0, 0, 0, 0.08);
+  --t-menu-shadow: 0 14px 44px rgba(0, 0, 0, 0.16);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: -0.01em;
+  --t-btn-weight: 400;
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: #0077ed;
+  --t-ghost-edge: #0071e3;
+  --t-ghost-ink: #0071e3;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: #e8e8ed;
+  --t-row-btn-shadow: 0 0 #0000;
+  --t-switch-on: #0071e3;
+  --t-switch-knob: #ffffff;
+  --t-danger: #e30000;
+  --t-danger-ink: #ffffff;
+  --t-danger-shadow: 0 0 #0000;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #1d1d1f;
+  --t-tab-radius: 999px;
+  --t-tab-track: #e8e8ed;
+  --t-tab-on: #1d1d1f;
+  --t-tab-on-ink: #ffffff;
+  --t-tab-on-shadow: 0 0 #0000;
+  --t-chip-ring: 0 0 #0000;
+  --t-chip-ok: #e3f6e8;
+  --t-chip-ok-ink: #157a35;
+  --t-chip-warn: #fff1cf;
+  --t-chip-warn-ink: #8a5a00;
+  --t-chip-danger: #ffe5e5;
+  --t-chip-danger-ink: #c30000;
+  --t-chip-info: #e3f0ff;
+  --t-chip-info-ink: #0066cc;
+  --t-notice-ring: 0 0 #0000;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #ffffff;
+  --t-rail-edge: transparent;
+  --t-rail-radius: 20px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #6e6e73;
+  --t-rail-hover: #f5f5f7;
+  --t-rail-hover-ink: #1d1d1f;
+  --t-rail-rule: #d2d2d7;
+  --t-rail-item-radius: 12px;
+  --t-rail-active: #1d1d1f;
+  --t-rail-active-ink: #ffffff;
+  --t-rail-active-shadow: 0 0 #0000;
+  --t-admin-rail-edge: #161617;
+  --t-admin-active: #0071e3;
+  --t-admin-active-ink: #ffffff;
+  --t-admin-bar-edge: 0 0 #0000;
+  --t-admin-badge: #0071e3;
+  --t-admin-badge-ink: #ffffff;
+}
+
+/* Its dark side (Account → Interface → «Dark theme»): the dark chapter — black page, near-black cards. */
+[data-app-theme="product-billboard-2"][data-theme="dark"],
+[data-app-theme="product-billboard-2"] [data-theme="dark"] {
+  --color-white: #161617;
+  --color-app-bg: #1d1d1f;
+  --color-app-plane: #000000;
+  --color-app-hover: #1d1d1f;
+  --color-app-button: #2a2a2d;
+  --color-app-foreground: #f5f5f7;
+  --color-app-ink-muted: #c7c7cc;
+  --color-app-ink-soft: #6e6e73;
+  --color-app-muted: #86868b;
+  --color-app-edge: #2a2a2d;
+  --color-app-rule: #3a3a3d;
+  --color-app-input-edge: #3a3a3d;
+  --color-app-primary: #0071e3;
+  --color-app-primary-ink: #ffffff;
+  --color-app-accent: #2997ff;
+  --color-app-info: #0d2744;
+  --color-app-navy: #6cb6ff;
+  --color-app-tab-active: #2c2850;
+  --color-app-notice-info: #0d2744;
+  --color-app-notice-warn: #33290c;
+  --color-app-notice-danger: #3d1414;
+  --color-app-notice-ok: #0f2c18;
+  --color-app-warn-ink: #f5c14e;
+  --color-app-danger-ink: #ff7b72;
+  --color-app-ok-ink: #5fd37c;
+  --color-app-admin: #161617;
+  --t-menu-edge: #3a3a3d;
+  --t-menu-shadow: 0 14px 44px rgba(0, 0, 0, 0.6);
+  --t-ghost-edge: #2997ff;
+  --t-ghost-ink: #2997ff;
+  --t-row-btn: #2a2a2d;
+  --t-tab-line: #f5f5f7;
+  --t-tab-track: #1d1d1f;
+  --t-tab-on: #f5f5f7;
+  --t-tab-on-ink: #1d1d1f;
+  --t-chip-ok: #0f2c18;
+  --t-chip-ok-ink: #5fd37c;
+  --t-chip-warn: #33290c;
+  --t-chip-warn-ink: #f5c14e;
+  --t-chip-danger: #3d1414;
+  --t-chip-danger-ink: #ff7b72;
+  --t-chip-info: #0d2744;
+  --t-chip-info-ink: #6cb6ff;
+  --t-rail-bg: #161617;
+  --t-rail-ink: #86868b;
+  --t-rail-hover: #1d1d1f;
+  --t-rail-hover-ink: #f5f5f7;
+  --t-rail-rule: #3a3a3d;
+  --t-rail-active: #f5f5f7;
+  --t-rail-active-ink: #1d1d1f;
+}

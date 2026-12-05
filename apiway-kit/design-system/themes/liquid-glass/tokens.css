@@ -1,0 +1,153 @@
+/*
+ * «Liquid glass». Dark by nature: a near-black blue page with drops of azure and cyan light behind the work
+ * area, panels of translucent blurred glass with a light rim, buttons of blue glass. Colour comes from the
+ * light behind the glass, never from fills. Pairs with the website style `liquid-glass`.
+ * The «Dark theme» switch has nothing to do here — hide it.
+ */
+[data-app-theme="liquid-glass"],
+[data-app-theme="liquid-glass"][data-theme="dark"],
+[data-app-theme="liquid-glass"] [data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Glass (themes/base.css → «Glass») */
+  --t-backdrop: 
+    radial-gradient(62vw 70vh at 62% 18%, rgba(43, 110, 240, 0.46), transparent 70%),
+    radial-gradient(46vw 60vh at 8% 72%, rgba(40, 190, 200, 0.22), transparent 70%),
+    radial-gradient(44vw 56vh at 96% 92%, rgba(111, 208, 255, 0.26), transparent 70%), #02060f;
+  --t-glass-fill: rgba(10, 20, 40, 0.5);
+  --t-glass-fill-strong: rgba(13, 24, 45, 0.92);
+  --t-glass-solid: rgba(15, 28, 51, 0.94);
+  --t-glass-filter: blur(22px) saturate(170%);
+  --t-glass-rim: inset 0 0 0 1px rgba(255, 255, 255, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+
+  /* Surfaces and ink. --color-white is what a hand-made panel without the glass hook gets: nearly solid. */
+  --color-white: #0f1c33;
+  --color-app-bg: #12203a;
+  --color-app-plane: #02060f;
+  --color-app-hover: rgba(255, 255, 255, 0.06);
+  --color-app-button: rgba(255, 255, 255, 0.1);
+  --color-app-foreground: #ffffff;
+  --color-app-ink-muted: #d0dbea;
+  --color-app-ink-soft: #7f90a8;
+  --color-app-muted: #9fb0c6;
+  --color-app-edge: rgba(255, 255, 255, 0.1);
+  --color-app-rule: rgba(255, 255, 255, 0.16);
+  --color-app-input-edge: rgba(255, 255, 255, 0.16);
+  --color-app-primary: #2b6ef0;
+  --color-app-primary-ink: #ffffff;
+  --color-app-accent: #6fd0ff;
+  --t-field-bg: rgba(255, 255, 255, 0.06);
+
+  /* Status and notices: faint tinted films */
+  --color-app-ok: #3ecf8e;
+  --color-app-warn: #f5b84a;
+  --color-app-danger-soft: #ff6b81;
+  --color-app-info: rgba(111, 208, 255, 0.18);
+  --color-app-navy: #bfe6ff;
+  --color-app-tab-active: rgba(255, 107, 200, 0.22);
+  --color-app-notice-info: rgba(43, 110, 240, 0.22);
+  --color-app-notice-warn: rgba(245, 184, 74, 0.16);
+  --color-app-notice-danger: rgba(255, 107, 129, 0.18);
+  --color-app-notice-ok: rgba(62, 207, 142, 0.15);
+  --color-app-warn-ink: #f5c97a;
+  --color-app-danger-ink: #ff9aaa;
+  --color-app-ok-ink: #7ee2b0;
+  --color-app-admin: #0b1730;
+  --color-app-admin-ink: #ffffff;
+
+  /* Shape: soft panels, small rounded buttons; pills only for status */
+  --radius-app-md: 8px;
+  --radius-app-lg: 10px;
+  --radius-app-xl: 12px;
+  --radius-app-pill: 12px;
+  --radius-app-card: 24px;
+  --radius-app-box: 14px;
+  --radius-app-chip: 8px;
+  --t-field-radius: 12px;
+
+  /* Type */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Wix Madefor Display", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-weight: 600;
+  --t-heading-tracking: -0.03em;
+  --t-title-size: 22px;
+  --t-title-sm-size: 17px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: inherit;
+  --t-label-case: none;
+  --t-label-tracking: normal;
+
+  /* Depth: the rim is drawn by the glass layer; a deep soft shadow under what floats */
+  --t-card-edge: transparent;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: transparent;
+  --t-menu-shadow: 0 30px 70px rgba(2, 6, 15, 0.7);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: normal;
+  --t-btn-weight: 500;
+  --t-btn-image: linear-gradient(180deg, rgba(74, 138, 255, 0.88), rgba(43, 110, 240, 0.62));
+  --t-btn-shadow: inset 0 0 0 1px rgba(140, 185, 255, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  --t-btn-hover: linear-gradient(180deg, rgba(104, 160, 255, 0.95), rgba(60, 124, 245, 0.78));
+  --t-ghost-edge: rgba(255, 255, 255, 0.18);
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: rgba(255, 255, 255, 0.08);
+  --t-row-btn-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+  --t-switch-on: #2b6ef0;
+  --t-switch-knob: #ffffff;
+  --t-danger: rgba(255, 107, 129, 0.24);
+  --t-danger-ink: #ffb3bf;
+  --t-danger-shadow: inset 0 0 0 1px rgba(255, 107, 129, 0.6);
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #6fd0ff;
+  --t-tab-radius: 12px;
+  --t-tab-track: rgba(255, 255, 255, 0.06);
+  --t-tab-on: rgba(111, 208, 255, 0.24);
+  --t-tab-on-ink: #ffffff;
+  --t-tab-on-shadow: inset 0 0 0 1px rgba(111, 208, 255, 0.5);
+  --t-chip-ring: inset 0 0 0 1px color-mix(in srgb, currentColor 32%, transparent);
+  --t-chip-ok: rgba(62, 207, 142, 0.16);
+  --t-chip-ok-ink: #7ee2b0;
+  --t-chip-warn: rgba(245, 184, 74, 0.16);
+  --t-chip-warn-ink: #f5c97a;
+  --t-chip-danger: rgba(255, 107, 129, 0.18);
+  --t-chip-danger-ink: #ff9aaa;
+  --t-chip-info: rgba(111, 208, 255, 0.18);
+  --t-chip-info-ink: #bfe6ff;
+  --t-notice-ring: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+
+  /* The rail (glass) and the admin bar */
+  --t-rail-bg: transparent;
+  --t-rail-edge: transparent;
+  --t-rail-radius: 22px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #9fb0c6;
+  --t-rail-hover: rgba(255, 255, 255, 0.08);
+  --t-rail-hover-ink: #ffffff;
+  --t-rail-rule: rgba(255, 255, 255, 0.16);
+  --t-rail-item-radius: 12px;
+  --t-rail-active: rgba(111, 208, 255, 0.22);
+  --t-rail-active-ink: #ffffff;
+  --t-rail-active-shadow: inset 0 0 0 1px rgba(111, 208, 255, 0.5);
+  --t-admin-rail-edge: transparent;
+  --t-admin-active: rgba(111, 208, 255, 0.3);
+  --t-admin-active-ink: #ffffff;
+  --t-admin-bar-edge: inset 0 -1px 0 rgba(111, 208, 255, 0.45);
+  --t-admin-badge: #2b6ef0;
+  --t-admin-badge-ink: #ffffff;
+}
+
+/* Fields are a faint light film, not the solid control colour. */
+[data-app-theme="liquid-glass"] .app-input {
+  background-color: var(--t-field-bg);
+}
+[data-app-theme="liquid-glass"] button.app-input:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+/* The button is glass too: its blue is a film, not a fill. */
+[data-app-theme="liquid-glass"] .app-btn-primary:not(:disabled) {
+  background-color: transparent;
+}

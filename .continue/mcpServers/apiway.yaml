@@ -1,0 +1,7 @@
+name: Apiway
+version: 0.0.1
+schema: v1
+mcpServers:
+  - name: Apiway
+    type: streamable-http
+    url: https://apiway.ai/api/mcp

@@ -1,0 +1,184 @@
+/*
+ * The FIRST version of this look, kept beside the reworked `gradient-productivity`.
+ * «Gradient productivity» White panes split by hairlines, a near-black button with
+ * 12px corners, solid coloured status badges, bold tight headings, and a near-black icon rail whose
+ * current item is the four-colour gradient — the only place the gradient lives.
+ * Pairs with the website style `gradient-productivity-2`.
+ */
+[data-app-theme="gradient-productivity-2"] {
+  --t-gradient: linear-gradient(135deg, #ff7a1a 0%, #ff3d8b 38%, #a44bf4 70%, #2f8bff 100%);
+
+  /* Surfaces and ink */
+  --color-white: #ffffff;
+  --color-app-bg: #ffffff;
+  --color-app-plane: #fafafa;
+  --color-app-hover: #f6f6f6;
+  --color-app-button: #f0f0f0;
+  --color-app-foreground: #202020;
+  --color-app-ink-muted: #646464;
+  --color-app-ink-soft: #a0a0a0;
+  --color-app-muted: #838383;
+  --color-app-edge: #e8e8e8;
+  --color-app-rule: #e8e8e8;
+  --color-app-input-edge: #e8e8e8;
+  --color-app-primary: #202020;
+  --color-app-primary-ink: #ffffff;
+  --color-app-accent: #7b68ee;
+
+  /* Status and notices */
+  --color-app-ok: #2ea36b;
+  --color-app-warn: #f0a020;
+  --color-app-danger-soft: #e5484d;
+  --color-app-info: #e3f2ff;
+  --color-app-navy: #0b5cab;
+  --color-app-tab-active: #e9e5ff;
+  --color-app-notice-info: #eaf5ff;
+  --color-app-notice-warn: #fff5dc;
+  --color-app-notice-danger: #ffecec;
+  --color-app-notice-ok: #e6f6ee;
+  --color-app-warn-ink: #9a5b00;
+  --color-app-danger-ink: #c62f35;
+  --color-app-ok-ink: #1f7f52;
+  --color-app-admin: #141414;
+  --color-app-admin-ink: #ffffff;
+
+  /* Shape */
+  --radius-app-md: 6px;
+  --radius-app-lg: 8px;
+  --radius-app-xl: 10px;
+  --radius-app-pill: 12px;
+  --radius-app-card: 12px;
+  --radius-app-box: 10px;
+  --radius-app-chip: 6px;
+
+  /* Type */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Plus Jakarta Sans", "Manrope", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --t-heading-weight: 700;
+  --t-heading-tracking: -0.03em;
+  --t-title-size: 22px;
+  --t-title-sm-size: 17px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: inherit;
+  --t-label-case: none;
+  --t-label-tracking: normal;
+
+  /* Depth */
+  --t-card-edge: #e8e8e8;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: #e8e8e8;
+  --t-menu-shadow: 0 12px 32px rgba(32, 32, 32, 0.12);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: normal;
+  --t-btn-weight: 600;
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: #3a3a3a;
+  --t-ghost-edge: #e8e8e8;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: #f0f0f0;
+  --t-row-btn-shadow: 0 0 #0000;
+  --t-switch-on: #7b68ee;
+  --t-switch-knob: #ffffff;
+  --t-danger: #e5484d;
+  --t-danger-ink: #ffffff;
+  --t-danger-shadow: 0 0 #0000;
+  --t-tab-track: #f0f0f0;
+  --t-tab-on: #202020;
+  --t-tab-on-ink: #ffffff;
+  --t-tab-on-shadow: 0 0 #0000;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #202020;
+  --t-tab-radius: 10px;
+  --t-chip-ring: 0 0 #0000;
+  --t-chip-ok: #2ea36b;
+  --t-chip-ok-ink: #ffffff;
+  --t-chip-warn: #f0a020;
+  --t-chip-warn-ink: #ffffff;
+  --t-chip-danger: #e5484d;
+  --t-chip-danger-ink: #ffffff;
+  --t-chip-info: #0091ff;
+  --t-chip-info-ink: #ffffff;
+  --t-notice-ring: 0 0 #0000;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #141414;
+  --t-rail-edge: #141414;
+  --t-rail-radius: 16px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #a8a8a8;
+  --t-rail-hover: #2a2a2a;
+  --t-rail-hover-ink: #ffffff;
+  --t-rail-rule: #3a3a3a;
+  --t-rail-item-radius: 10px;
+  --t-rail-active: var(--t-gradient);
+  --t-rail-active-ink: #ffffff;
+  --t-rail-active-shadow: 0 0 #0000;
+  --t-admin-rail-edge: #141414;
+  --t-admin-active: var(--t-gradient);
+  --t-admin-active-ink: #ffffff;
+  --t-admin-bar-edge: 0 0 #0000;
+  --t-admin-badge: var(--t-gradient);
+  --t-admin-badge-ink: #ffffff;
+}
+
+/* A product in Russian (any Cyrillic language — the page's `lang`): Plus Jakarta Sans has no such letters, so the
+   whole heading is set in Manrope, one face for letters and digits. */
+[data-app-theme="gradient-productivity-2"]:is(:lang(ru), :lang(uk), :lang(be), :lang(bg), :lang(sr), :lang(mk), :lang(kk)) {
+  --t-heading-font: "Manrope", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Its dark side (Account → Interface → «Dark theme»). */
+[data-app-theme="gradient-productivity-2"][data-theme="dark"],
+[data-app-theme="gradient-productivity-2"] [data-theme="dark"] {
+  --color-white: #19191b;
+  --color-app-bg: #202022;
+  --color-app-plane: #0f0f10;
+  --color-app-hover: #252527;
+  --color-app-button: #2c2c2f;
+  --color-app-foreground: #f5f5f5;
+  --color-app-ink-muted: #b8b8b8;
+  --color-app-ink-soft: #808080;
+  --color-app-muted: #a3a3a3;
+  --color-app-edge: #2a2a2c;
+  --color-app-rule: #353538;
+  --color-app-input-edge: #353538;
+  --color-app-primary: #f5f5f5;
+  --color-app-primary-ink: #141414;
+  --color-app-accent: #9d8ff5;
+  --color-app-info: #10283d;
+  --color-app-navy: #8ecbff;
+  --color-app-tab-active: #2f2960;
+  --color-app-notice-info: #10283d;
+  --color-app-notice-warn: #33280e;
+  --color-app-notice-danger: #3f1a1c;
+  --color-app-notice-ok: #112b1f;
+  --color-app-warn-ink: #f5c16c;
+  --color-app-danger-ink: #ff9a9d;
+  --color-app-ok-ink: #62d39a;
+  --color-app-admin: #000000;
+  --t-card-edge: #2a2a2c;
+  --t-menu-edge: #353538;
+  --t-menu-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --t-btn-hover: #dcdcdc;
+  --t-ghost-edge: #353538;
+  --t-tab-track: #0f0f10;
+  --t-tab-on: #f5f5f5;
+  --t-tab-on-ink: #141414;
+  --t-row-btn: #2c2c2f;
+  --t-tab-line: #f5f5f5;
+  --t-rail-bg: #000000;
+  --t-rail-edge: #2a2a2c;
+  --t-admin-rail-edge: #2a2a2c;
+}
+
+/* The admin bar carries the gradient as a thin line under it — the cabinet has no such bar at all. */
+[data-app-theme="gradient-productivity-2"] .app-admin-bar {
+  background-image: var(--t-gradient);
+  background-size: 100% 2px;
+  background-position: left bottom;
+  background-repeat: no-repeat;
+}

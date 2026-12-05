@@ -1,0 +1,30 @@
+/*
+ * Themes for the inside screens (README.md). The app's global stylesheet imports this file ONCE, right
+ * after the kit's tokens.css (the starter's app/globals.css already does).
+ * Nothing here applies until something on the page carries data-app-theme="<id>" (AppShell sets it from
+ * app.config.ts), so an app without a theme looks exactly as before.
+ */
+@import "./base.css";
+@import "./apiway/tokens.css";
+@import "./playful-tech/tokens.css";
+@import "./dark-console/tokens.css";
+@import "./hairline-product/tokens.css";
+@import "./gradient-productivity/tokens.css";
+@import "./light-antiqua/tokens.css";
+@import "./fashion-masthead/tokens.css";
+@import "./product-billboard/tokens.css";
+@import "./liquid-glass/tokens.css";
+@import "./glass-white/tokens.css";
+@import "./glass-black/tokens.css";
+@import "./bitmap-grotesk/tokens.css";
+@import "./playful-tech-2/tokens.css";
+@import "./dark-console-2/tokens.css";
+@import "./hairline-product-2/tokens.css";
+@import "./gradient-productivity-2/tokens.css";
+@import "./light-antiqua-2/tokens.css";
+@import "./fashion-masthead-2/tokens.css";
+@import "./product-billboard-2/tokens.css";
+@import "./liquid-glass-2/tokens.css";
+@import "./glass-white-2/tokens.css";
+@import "./glass-black-2/tokens.css";
+@import "./bitmap-grotesk-2/tokens.css";

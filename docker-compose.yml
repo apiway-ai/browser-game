@@ -1,0 +1,24 @@
+# One command, no account, no keys: `docker compose up`, then open http://localhost:3000
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app
+      POSTGRES_DB: app
+    volumes: [app-db:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app"]
+      interval: 2s
+      retries: 30
+  app:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      DATABASE_URL: postgres://app:app@db:5432/app
+      APP_URL: http://localhost:3000
+      # APP_PASSWORD: change-me   # turn on before the CRM is reachable from the internet
+    depends_on:
+      db: { condition: service_healthy }
+volumes:
+  app-db:

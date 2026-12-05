@@ -1,0 +1,161 @@
+/*
+ * The FIRST version of this look, kept beside the reworked `liquid-glass`.
+ * «Liquid glass». Dark by nature: a near-black violet page with a soft glow behind the work area, panels of
+ * translucent blurred glass with a light rim, small violet-glass buttons. Colour comes from the light behind
+ * the glass, never from fills. Pairs with the website style `liquid-glass-2`.
+ * The «Dark theme» switch has nothing to do here — hide it.
+ */
+[data-app-theme="liquid-glass-2"],
+[data-app-theme="liquid-glass-2"][data-theme="dark"],
+[data-app-theme="liquid-glass-2"] [data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Glass (themes/base.css → «Glass») */
+  --t-backdrop:
+    radial-gradient(62vw 70vh at 62% 18%, rgba(80, 70, 228, 0.46), transparent 70%),
+    radial-gradient(46vw 60vh at 8% 72%, rgba(110, 80, 255, 0.26), transparent 70%),
+    radial-gradient(44vw 56vh at 96% 92%, rgba(147, 130, 255, 0.3), transparent 70%), #030014;
+  --t-glass-fill: rgba(16, 11, 44, 0.5);
+  --t-glass-fill-strong: rgba(18, 13, 46, 0.9);
+  --t-glass-solid: rgba(28, 23, 56, 0.94);
+  --t-glass-filter: blur(22px) saturate(170%);
+  --t-glass-rim: inset 0 0 0 1px rgba(255, 255, 255, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+
+  /* Surfaces and ink. --color-white is what a hand-made panel without the glass hook gets: nearly solid. */
+  --color-white: #15102f;
+  --color-app-bg: #140f30;
+  --color-app-plane: #030014;
+  --color-app-hover: rgba(255, 255, 255, 0.06);
+  --color-app-button: rgba(255, 255, 255, 0.1);
+  --color-app-foreground: #ffffff;
+  --color-app-ink-muted: #cfcbe2;
+  --color-app-ink-soft: #8d88a6;
+  --color-app-muted: #a9a5bd;
+  --color-app-edge: rgba(255, 255, 255, 0.1);
+  --color-app-rule: rgba(255, 255, 255, 0.16);
+  --color-app-input-edge: rgba(255, 255, 255, 0.16);
+  --color-app-primary: #5046e4;
+  --color-app-primary-ink: #ffffff;
+  --color-app-accent: #9382ff;
+  --t-field-bg: rgba(255, 255, 255, 0.06);
+
+  /* Status and notices: faint tinted films */
+  --color-app-ok: #3ecf8e;
+  --color-app-warn: #f5b84a;
+  --color-app-danger-soft: #ff6b81;
+  --color-app-info: rgba(147, 130, 255, 0.2);
+  --color-app-navy: #c3b9ff;
+  --color-app-tab-active: rgba(255, 107, 200, 0.22);
+  --color-app-notice-info: rgba(110, 120, 255, 0.2);
+  --color-app-notice-warn: rgba(245, 184, 74, 0.16);
+  --color-app-notice-danger: rgba(255, 107, 129, 0.18);
+  --color-app-notice-ok: rgba(62, 207, 142, 0.15);
+  --color-app-warn-ink: #f5c97a;
+  --color-app-danger-ink: #ff9aaa;
+  --color-app-ok-ink: #7ee2b0;
+  --color-app-admin: #1b1546;
+  --color-app-admin-ink: #ffffff;
+
+  /* Shape: soft panels, small rounded buttons; pills only for status */
+  --radius-app-md: 6px;
+  --radius-app-lg: 8px;
+  --radius-app-xl: 10px;
+  --radius-app-pill: 8px;
+  --radius-app-card: 16px;
+  --radius-app-box: 12px;
+  --radius-app-chip: 999px;
+  --t-field-radius: 10px;
+
+  /* Type */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --t-heading-weight: 500;
+  --t-heading-tracking: 0;
+  --t-title-size: 22px;
+  --t-title-sm-size: 17px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: inherit;
+  --t-label-case: none;
+  --t-label-tracking: normal;
+
+  /* Depth: the rim is drawn by the glass layer; a deep soft shadow under what floats */
+  --t-card-edge: transparent;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: transparent;
+  --t-menu-shadow: 0 30px 70px rgba(3, 0, 20, 0.7);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: normal;
+  --t-btn-weight: 500;
+  --t-btn-image: linear-gradient(180deg, rgba(120, 100, 255, 0.78), rgba(80, 70, 228, 0.55));
+  --t-btn-shadow: inset 0 0 0 1px rgba(170, 155, 255, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  --t-btn-hover: linear-gradient(180deg, rgba(140, 122, 255, 0.92), rgba(96, 86, 240, 0.7));
+  --t-ghost-edge: rgba(255, 255, 255, 0.18);
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: rgba(255, 255, 255, 0.08);
+  --t-row-btn-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+  --t-switch-on: #5046e4;
+  --t-switch-knob: #ffffff;
+  --t-danger: rgba(255, 107, 129, 0.24);
+  --t-danger-ink: #ffb3bf;
+  --t-danger-shadow: inset 0 0 0 1px rgba(255, 107, 129, 0.6);
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #9382ff;
+  --t-tab-radius: 999px;
+  --t-tab-track: rgba(255, 255, 255, 0.06);
+  --t-tab-on: rgba(147, 130, 255, 0.34);
+  --t-tab-on-ink: #ffffff;
+  --t-tab-on-shadow: inset 0 0 0 1px rgba(170, 155, 255, 0.5);
+  --t-chip-ring: inset 0 0 0 1px color-mix(in srgb, currentColor 32%, transparent);
+  --t-chip-ok: rgba(62, 207, 142, 0.16);
+  --t-chip-ok-ink: #7ee2b0;
+  --t-chip-warn: rgba(245, 184, 74, 0.16);
+  --t-chip-warn-ink: #f5c97a;
+  --t-chip-danger: rgba(255, 107, 129, 0.18);
+  --t-chip-danger-ink: #ff9aaa;
+  --t-chip-info: rgba(147, 130, 255, 0.2);
+  --t-chip-info-ink: #c3b9ff;
+  --t-notice-ring: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+
+  /* The rail (glass) and the admin bar */
+  --t-rail-bg: transparent;
+  --t-rail-edge: transparent;
+  --t-rail-radius: 18px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #a9a5bd;
+  --t-rail-hover: rgba(255, 255, 255, 0.08);
+  --t-rail-hover-ink: #ffffff;
+  --t-rail-rule: rgba(255, 255, 255, 0.16);
+  --t-rail-item-radius: 10px;
+  --t-rail-active: rgba(147, 130, 255, 0.32);
+  --t-rail-active-ink: #ffffff;
+  --t-rail-active-shadow: inset 0 0 0 1px rgba(170, 155, 255, 0.55);
+  --t-admin-rail-edge: transparent;
+  --t-admin-active: rgba(147, 130, 255, 0.4);
+  --t-admin-active-ink: #ffffff;
+  --t-admin-bar-edge: inset 0 -1px 0 rgba(170, 155, 255, 0.45);
+  --t-admin-badge: #5046e4;
+  --t-admin-badge-ink: #ffffff;
+}
+
+/* Fields are a faint light film, not the solid control colour. */
+[data-app-theme="liquid-glass-2"] .app-input {
+  background-color: var(--t-field-bg);
+}
+[data-app-theme="liquid-glass-2"] button.app-input:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+/* The button is glass too: its violet is a film, not a fill. */
+[data-app-theme="liquid-glass-2"] .app-btn-primary:not(:disabled) {
+  background-color: transparent;
+}
+/* Headings fade from white to a cool grey. */
+[data-app-theme="liquid-glass-2"] :is(.app-title, .app-title-sm) {
+  background: linear-gradient(180deg, #ffffff 30%, #b9b4d6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

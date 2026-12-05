@@ -1,0 +1,185 @@
+/*
+ * The FIRST version of this look, kept beside the reworked `hairline-product`.
+ * «Hairline product» White and 1px hairlines, no shadows except under what floats,
+ * a near-black button with 10px corners, blue only on small marks, a light rail.
+ * Pairs with the website style `hairline-product-2`.
+ */
+[data-app-theme="hairline-product-2"] {
+  /* Surfaces and ink */
+  --color-white: #ffffff;
+  --color-app-bg: #ffffff;
+  --color-app-plane: #fafafb;
+  --color-app-hover: #f6f7f8;
+  --color-app-button: #f1f2f4;
+  --color-app-foreground: #242629;
+  --color-app-ink-muted: #5c6068;
+  --color-app-ink-soft: #9a9ea6;
+  --color-app-muted: #717680;
+  --color-app-edge: #e6e7ea;
+  --color-app-rule: #e6e7ea;
+  --color-app-input-edge: #e6e7ea;
+  --color-app-primary: #242629;
+  --color-app-primary-ink: #ffffff;
+  --color-app-accent: #266df0;
+
+  /* Status and notices */
+  --color-app-ok: #17a05e;
+  --color-app-warn: #e7a321;
+  --color-app-danger-soft: #d8452b;
+  --color-app-info: #e5eeff;
+  --color-app-navy: #2b4c8c;
+  --color-app-tab-active: #ece8ff;
+  --color-app-notice-info: #eef4ff;
+  --color-app-notice-warn: #fff7df;
+  --color-app-notice-danger: #ffefeb;
+  --color-app-notice-ok: #e9fcf1;
+  --color-app-warn-ink: #8a5a00;
+  --color-app-danger-ink: #b3341d;
+  --color-app-ok-ink: #0b7a47;
+  --color-app-admin: #111113;
+  --color-app-admin-ink: #ffffff;
+
+  /* Shape */
+  --radius-app-md: 6px;
+  --radius-app-lg: 8px;
+  --radius-app-xl: 10px;
+  --radius-app-pill: 10px;
+  --radius-app-card: 12px;
+  --radius-app-box: 10px;
+  --radius-app-chip: 6px;
+
+  /* Type */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --t-heading-weight: 600;
+  --t-heading-tracking: -0.02em;
+  --t-title-size: 20px;
+  --t-title-sm-size: 15px;
+  --t-small-size: 13px;
+  --t-body-tracking: -0.01em;
+  --t-data-font: inherit;
+  --t-label-case: none;
+  --t-label-tracking: normal;
+
+  /* Depth */
+  --t-card-edge: #e6e7ea;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: #e6e7ea;
+  --t-menu-shadow: 0 10px 28px rgba(36, 38, 41, 0.1), 0 1px 2px rgba(36, 38, 41, 0.06);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: -0.01em;
+  --t-btn-weight: 500;
+  --t-btn-shadow: 0 1px 2px rgba(36, 38, 41, 0.18);
+  --t-btn-hover: #3a3d42;
+  --t-ghost-edge: #e6e7ea;
+  --t-ghost-shadow: 0 1px 2px rgba(36, 38, 41, 0.05);
+  --t-row-btn: #ffffff;
+  --t-row-btn-shadow: inset 0 0 0 1px #e6e7ea;
+  --t-switch-on: #266df0;
+  --t-switch-knob: #ffffff;
+  --t-danger: #d8452b;
+  --t-danger-ink: #ffffff;
+  --t-danger-shadow: 0 1px 2px rgba(36, 38, 41, 0.18);
+  --t-tab-track: #f1f2f4;
+  --t-tab-on: #ffffff;
+  --t-tab-on-ink: #242629;
+  --t-tab-on-shadow: 0 0 0 1px #e6e7ea, 0 1px 2px rgba(36, 38, 41, 0.1);
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #242629;
+  --t-tab-radius: 10px;
+  --t-chip-ring: inset 0 0 0 1px color-mix(in srgb, currentColor 16%, transparent);
+  --t-chip-ok: #e0fced;
+  --t-chip-ok-ink: #0b7a47;
+  --t-chip-warn: #fff4d6;
+  --t-chip-warn-ink: #8a5a00;
+  --t-chip-danger: #ffe9e5;
+  --t-chip-danger-ink: #b3341d;
+  --t-chip-info: #e5eeff;
+  --t-chip-info-ink: #2b4c8c;
+  --t-notice-ring: inset 0 0 0 1px rgba(36, 38, 41, 0.06);
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #ffffff;
+  --t-rail-edge: #e6e7ea;
+  --t-rail-radius: 14px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #5c6068;
+  --t-rail-hover: #f6f7f8;
+  --t-rail-hover-ink: #242629;
+  --t-rail-rule: #e6e7ea;
+  --t-rail-item-radius: 8px;
+  --t-rail-active: #f1f2f4;
+  --t-rail-active-ink: #242629;
+  --t-rail-active-shadow: 0 0 #0000;
+  --t-admin-rail-edge: #111113;
+  --t-admin-active: #2c2e35;
+  --t-admin-active-ink: #ffffff;
+  --t-admin-bar-edge: 0 0 #0000;
+  --t-admin-badge: #266df0;
+  --t-admin-badge-ink: #ffffff;
+}
+
+/* Its dark side (Account → Interface → «Dark theme»). */
+[data-app-theme="hairline-product-2"][data-theme="dark"],
+[data-app-theme="hairline-product-2"] [data-theme="dark"] {
+  --color-white: #18191c;
+  --color-app-bg: #1e1f23;
+  --color-app-plane: #111113;
+  --color-app-hover: #222327;
+  --color-app-button: #2c2e35;
+  --color-app-foreground: #ffffff;
+  --color-app-ink-muted: #b5b7bd;
+  --color-app-ink-soft: #7d8088;
+  --color-app-muted: #9a9ca3;
+  --color-app-edge: #26272b;
+  --color-app-rule: #2f3136;
+  --color-app-input-edge: #2f3136;
+  --color-app-primary: #ffffff;
+  --color-app-primary-ink: #111113;
+  --color-app-accent: #5b93ff;
+  --color-app-info: #17233f;
+  --color-app-navy: #a9c5ff;
+  --color-app-tab-active: #2d2850;
+  --color-app-notice-info: #17233f;
+  --color-app-notice-warn: #33290f;
+  --color-app-notice-danger: #3d1c16;
+  --color-app-notice-ok: #10291d;
+  --color-app-warn-ink: #f2c14e;
+  --color-app-danger-ink: #ff9d8c;
+  --color-app-ok-ink: #5fd39b;
+  --color-app-admin: #000000;
+  --t-card-edge: #26272b;
+  --t-menu-edge: #2f3136;
+  --t-menu-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: #e4e5e8;
+  --t-ghost-edge: #2f3136;
+  --t-danger-shadow: 0 0 #0000;
+  --t-tab-track: #111113;
+  --t-tab-on: #2c2e35;
+  --t-tab-on-ink: #ffffff;
+  --t-tab-on-shadow: 0 0 #0000;
+  --t-row-btn: #1e1f23;
+  --t-row-btn-shadow: inset 0 0 0 1px #2f3136;
+  --t-tab-line: #ffffff;
+  --t-chip-ok: #10291d;
+  --t-chip-ok-ink: #5fd39b;
+  --t-chip-warn: #33290f;
+  --t-chip-warn-ink: #f2c14e;
+  --t-chip-danger: #3d1c16;
+  --t-chip-danger-ink: #ff9d8c;
+  --t-chip-info: #17233f;
+  --t-chip-info-ink: #a9c5ff;
+  --t-notice-ring: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --t-rail-bg: #18191c;
+  --t-rail-edge: #26272b;
+  --t-rail-ink: #9a9ca3;
+  --t-rail-hover: #222327;
+  --t-rail-hover-ink: #ffffff;
+  --t-rail-rule: #2f3136;
+  --t-rail-active: #2c2e35;
+  --t-rail-active-ink: #ffffff;
+}

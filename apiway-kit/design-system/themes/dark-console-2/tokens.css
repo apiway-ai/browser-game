@@ -1,0 +1,127 @@
+/*
+ * The FIRST version of this look, kept beside the reworked `dark-console`.
+ * «Dark console». Dark by nature: three steps of grey split by hairlines, no shadows,
+ * a deep-green button with a thin green edge, mint for links and marks, monospace for data.
+ * Pairs with the website style `dark-console-2`. The «Dark theme» switch has nothing to do here — hide it.
+ */
+[data-app-theme="dark-console-2"],
+[data-app-theme="dark-console-2"][data-theme="dark"],
+[data-app-theme="dark-console-2"] [data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Surfaces and ink */
+  --color-white: #1c1c1c;
+  --color-app-bg: #242424;
+  --color-app-plane: #171717;
+  --color-app-hover: #262626;
+  --color-app-button: #2a2a2a;
+  --color-app-foreground: #fafafa;
+  --color-app-ink-muted: #b4b4b4;
+  --color-app-ink-soft: #898989;
+  --color-app-muted: #898989;
+  --color-app-edge: #2e2e2e;
+  --color-app-rule: #3a3a3a;
+  --color-app-input-edge: #3a3a3a;
+  --color-app-primary: #006239;
+  --color-app-primary-ink: #fafafa;
+  --color-app-accent: #3ecf8e;
+
+  /* Status and notices */
+  --color-app-ok: #3ecf8e;
+  --color-app-warn: #f5b84a;
+  --color-app-danger-soft: #e5484d;
+  --color-app-info: #12233a;
+  --color-app-navy: #8fc0ff;
+  --color-app-tab-active: #3a2a5c;
+  --color-app-notice-info: #13233a;
+  --color-app-notice-warn: #33270d;
+  --color-app-notice-danger: #3f1813;
+  --color-app-notice-ok: #10291f;
+  --color-app-warn-ink: #f5c16c;
+  --color-app-danger-ink: #ff9a8f;
+  --color-app-ok-ink: #3ecf8e;
+  --color-app-admin: #0a2e20;
+  --color-app-admin-ink: #fafafa;
+
+  /* Shape: rounded rectangles; pills only for tabs and status */
+  --radius-app-md: 6px;
+  --radius-app-lg: 8px;
+  --radius-app-xl: 10px;
+  --radius-app-pill: 9px;
+  --radius-app-card: 12px;
+  --radius-app-box: 10px;
+  --radius-app-chip: 150px;
+
+  /* Type */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Manrope", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --t-heading-weight: 600;
+  --t-heading-tracking: 0;
+  --t-title-size: 20px;
+  --t-title-sm-size: 16px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --t-label-case: none;
+  --t-label-tracking: normal;
+
+  /* Depth: hairlines only */
+  --t-card-edge: #2e2e2e;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: #3a3a3a;
+  --t-menu-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: normal;
+  --t-btn-weight: 500;
+  --t-btn-shadow: inset 0 0 0 1px rgba(62, 207, 142, 0.35);
+  --t-btn-hover: #00754a;
+  --t-ghost-edge: #3a3a3a;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: #242424;
+  --t-row-btn-shadow: inset 0 0 0 1px #3a3a3a;
+  --t-switch-on: #3ecf8e;
+  --t-switch-knob: #fafafa;
+  --t-danger: #541c15;
+  --t-danger-ink: #ff9a8f;
+  --t-danger-shadow: inset 0 0 0 1px rgba(229, 72, 77, 0.55);
+  --t-tab-track: #171717;
+  --t-tab-on: #2e2e2e;
+  --t-tab-on-ink: #fafafa;
+  --t-tab-on-shadow: inset 0 0 0 1px #3a3a3a;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #3ecf8e;
+  --t-tab-radius: 150px;
+  --t-chip-ring: inset 0 0 0 1px color-mix(in srgb, currentColor 30%, transparent);
+  --t-chip-ok: #0f2e22;
+  --t-chip-ok-ink: #3ecf8e;
+  --t-chip-warn: #33270d;
+  --t-chip-warn-ink: #f5c16c;
+  --t-chip-danger: #541c15;
+  --t-chip-danger-ink: #ff9a8f;
+  --t-chip-info: #12233a;
+  --t-chip-info-ink: #8fc0ff;
+  --t-notice-ring: inset 0 0 0 1px rgba(255, 255, 255, 0.07);
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #121212;
+  --t-rail-edge: #2e2e2e;
+  --t-rail-radius: 12px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #898989;
+  --t-rail-hover: #1f1f1f;
+  --t-rail-hover-ink: #fafafa;
+  --t-rail-rule: #2e2e2e;
+  --t-rail-item-radius: 8px;
+  --t-rail-active: #262626;
+  --t-rail-active-ink: #fafafa;
+  --t-rail-active-shadow: inset 0 0 0 1px #3a3a3a;
+  --t-admin-rail-edge: rgba(62, 207, 142, 0.3);
+  --t-admin-active: #3ecf8e;
+  --t-admin-active-ink: #0a2e20;
+  --t-admin-bar-edge: inset 0 -1px 0 rgba(62, 207, 142, 0.35);
+  --t-admin-badge: #3ecf8e;
+  --t-admin-badge-ink: #0a2e20;
+}

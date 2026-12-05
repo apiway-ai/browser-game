@@ -1,0 +1,208 @@
+/*
+ * «Gradient productivity». White panes on a cool grey page, generous corners, a near-black pill button, bold
+ * tight headings, and ONE mint → sky → indigo gradient kept for the current rail item and the admin mark.
+ * Pairs with the website style `gradient-productivity`.
+ */
+[data-app-theme="gradient-productivity"] {
+  /* Surfaces and ink */
+  --color-white: #ffffff;
+  --color-app-bg: #ffffff;
+  --color-app-plane: #f4f6fa;
+  --color-app-hover: #f6f7f7;
+  --color-app-button: #eeeff0;
+  --color-app-foreground: #2a3140;
+  --color-app-ink-muted: #4a5161;
+  --color-app-ink-soft: #9298a3;
+  --color-app-muted: #646c7c;
+  --color-app-edge: #e3e7ee;
+  --color-app-rule: #c9ced6;
+  --color-app-input-edge: #c9ced6;
+  --color-app-primary: #10151f;
+  --color-app-primary-ink: #ffffff;
+  --color-app-accent: #1493e6;
+
+  /* Status and notices */
+  --color-app-ok: #2f9e5b;
+  --color-app-warn: #dfa02e;
+  --color-app-danger-soft: #d8452b;
+  --color-app-info: #e3f2fc;
+  --color-app-navy: #0e639b;
+  --color-app-tab-active: #d0e9fa;
+  --color-app-notice-info: #e3f2fc;
+  --color-app-notice-warn: #faf0de;
+  --color-app-notice-danger: #fae9e6;
+  --color-app-notice-ok: #e6f3eb;
+  --color-app-warn-ink: #8a5a00;
+  --color-app-danger-ink: #b3341d;
+  --color-app-ok-ink: #1f6b3f;
+  --color-app-admin: #2a3140;
+  --color-app-admin-ink: #ffffff;
+
+  /* Shape */
+  --radius-app-md: 8px;
+  --radius-app-lg: 10px;
+  --radius-app-xl: 12px;
+  --radius-app-pill: 999px;
+  --radius-app-card: 20px;
+  --radius-app-box: 14px;
+  --radius-app-chip: 999px;
+  --t-field-radius: 12px;
+
+  /* Type */
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-weight: 800;
+  --t-heading-tracking: -0.035em;
+  --t-title-size: 23px;
+  --t-title-sm-size: 17px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: inherit;
+  --t-label-case: none;
+  --t-label-tracking: normal;
+
+  /* Depth */
+  --t-card-edge: #e3e7ee;
+  --t-card-shadow: 0 12px 30px -22px rgba(42, 49, 64, 0.3);
+  --t-menu-edge: #c9ced6;
+  --t-menu-shadow: 0 18px 40px -18px rgba(42, 49, 64, 0.32);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: normal;
+  --t-btn-weight: 500;
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: #363a43;
+  --t-ghost-edge: #c9ced6;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: #eeeff0;
+  --t-row-btn-shadow: 0 0 #0000;
+  --t-switch-on: #1493e6;
+  --t-switch-knob: #ffffff;
+  --t-danger: #c93a22;
+  --t-danger-ink: #ffffff;
+  --t-danger-shadow: 0 0 #0000;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #10151f;
+  --t-tab-radius: 999px;
+  --t-tab-track: #eeeff0;
+  --t-tab-on: #10151f;
+  --t-tab-on-ink: #ffffff;
+  --t-tab-on-shadow: 0 0 #0000;
+  --t-chip-ring: 0 0 #0000;
+  --t-chip-ok: #deefe5;
+  --t-chip-ok-ink: #1f6b3f;
+  --t-chip-warn: #f9ecd5;
+  --t-chip-warn-ink: #8a5a00;
+  --t-chip-danger: #f9e1dd;
+  --t-chip-danger-ink: #b3341d;
+  --t-chip-info: #d9eefb;
+  --t-chip-info-ink: #0e639b;
+  --t-notice-ring: 0 0 #0000;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #ffffff;
+  --t-rail-edge: #e3e7ee;
+  --t-rail-radius: 20px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #646c7c;
+  --t-rail-hover: #f6f7f7;
+  --t-rail-hover-ink: #2a3140;
+  --t-rail-rule: #c9ced6;
+  --t-rail-item-radius: 14px;
+  --t-rail-active: var(--t-gradient);
+  --t-rail-active-ink: #ffffff;
+  --t-rail-active-shadow: 0 0 #0000;
+  --t-admin-rail-edge: #2a3140;
+  --t-admin-active: var(--t-gradient);
+  --t-admin-active-ink: #ffffff;
+  --t-admin-bar-edge: 0 0 #0000;
+  --t-admin-badge: var(--t-gradient);
+  --t-admin-badge-ink: #ffffff;
+}
+
+/* Its dark side (Account → Interface → «Dark theme»). */
+[data-app-theme="gradient-productivity"][data-theme="dark"],
+[data-app-theme="gradient-productivity"] [data-theme="dark"] {
+  /* Surfaces and ink */
+  --color-white: #121826;
+  --color-app-bg: #1d2330;
+  --color-app-plane: #0b0f18;
+  --color-app-hover: #212734;
+  --color-app-button: #2e3441;
+  --color-app-foreground: #e8ecf3;
+  --color-app-ink-muted: #c6ccd7;
+  --color-app-ink-soft: #7c8492;
+  --color-app-muted: #aab2c0;
+  --color-app-edge: #232a38;
+  --color-app-rule: #3f4552;
+  --color-app-input-edge: #3f4552;
+  --color-app-primary: #ffffff;
+  --color-app-primary-ink: #0b0f18;
+  --color-app-accent: #46d6ad;
+
+  /* Status and notices */
+  --color-app-ok: #4cc38a;
+  --color-app-warn: #e8b34a;
+  --color-app-danger-soft: #ff7a6b;
+  --color-app-info: #1c3e41;
+  --color-app-navy: #7ee2c6;
+  --color-app-tab-active: #214d4c;
+  --color-app-notice-info: #1c3e41;
+  --color-app-notice-warn: #453d2f;
+  --color-app-notice-danger: #412c34;
+  --color-app-notice-ok: #1e3a3a;
+  --color-app-warn-ink: #f2c66a;
+  --color-app-danger-ink: #ff9e8c;
+  --color-app-ok-ink: #7ad49a;
+  --color-app-admin: #06080d;
+
+  /* Depth */
+  --t-card-edge: #232a38;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: #3f4552;
+  --t-menu-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.65);
+
+  /* Buttons */
+  --t-btn-hover: #d8d9da;
+  --t-ghost-edge: #3f4552;
+  --t-row-btn: #2e3441;
+  --t-switch-on: #46d6ad;
+  --t-danger: #d8452b;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #ffffff;
+  --t-tab-track: #2e3441;
+  --t-tab-on: #ffffff;
+  --t-tab-on-ink: #0b0f18;
+  --t-chip-ok: #20413e;
+  --t-chip-ok-ink: #7ad49a;
+  --t-chip-warn: #4e4330;
+  --t-chip-warn-ink: #f2c66a;
+  --t-chip-danger: #4b3037;
+  --t-chip-danger-ink: #ff9e8c;
+  --t-chip-info: #1e4646;
+  --t-chip-info-ink: #7ee2c6;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #121826;
+  --t-rail-edge: #232a38;
+  --t-rail-ink: #aab2c0;
+  --t-rail-hover: #212734;
+  --t-rail-hover-ink: #e8ecf3;
+  --t-rail-rule: #3f4552;
+  --t-admin-rail-edge: #06080d;
+}
+
+/* The one gradient. */
+[data-app-theme="gradient-productivity"] {
+  --t-gradient: linear-gradient(135deg, #46d6ad 0%, #1493e6 55%, #5b5bd6 100%);
+}
+/* The admin bar carries it as a thin line under it — the cabinet has no such bar at all. */
+[data-app-theme="gradient-productivity"] .app-admin-bar {
+  background-image: var(--t-gradient);
+  background-size: 100% 2px;
+  background-position: left bottom;
+  background-repeat: no-repeat;
+}

@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "../apiway-kit/design-system/tokens.css";
+/* Ready looks for the inside screens — applied only when app.config.ts names a `theme`. */
+@import "../apiway-kit/design-system/themes/themes.css";
+
+/* App-specific styles go below — prefer the kit's classes and tokens over new CSS. */

@@ -1,0 +1,203 @@
+/*
+ * The FIRST version of this look, kept beside the reworked `bitmap-grotesk`.
+ * «Bitmap grotesk» Loud, retro, square: a white page, cards as old desktop windows —
+ * a 1px ink line inside a double frame and a black title bar — square black buttons, pink bands,
+ * tight grotesk headings, monospace for data and labels. Pairs with the website style `bitmap-grotesk-2`.
+ */
+[data-app-theme="bitmap-grotesk-2"] {
+  /* Surfaces and ink */
+  --color-white: #fefefe;
+  --color-app-bg: #fefefe;
+  --color-app-plane: #fefefe;
+  --color-app-hover: #efefef;
+  --color-app-button: #dedede;
+  --color-app-foreground: #1e1e1e;
+  --color-app-ink-muted: #4a4a4a;
+  --color-app-ink-soft: #8a8a8a;
+  --color-app-muted: #6b6b6b;
+  --color-app-edge: #c4c4c4;
+  --color-app-rule: #1e1e1e;
+  --color-app-input-edge: #1e1e1e;
+  --color-app-primary: #1e1e1e;
+  --color-app-primary-ink: #fefefe;
+  --color-app-accent: #f386a1;
+
+  /* Status and notices: ink, grey, pink and three chip colours */
+  --color-app-ok: #2f8a2f;
+  --color-app-warn: #f386a1;
+  --color-app-danger-soft: #7d4a35;
+  --color-app-info: #dce5f2;
+  --color-app-navy: #3a67a8;
+  --color-app-tab-active: #fbd3dd;
+  --color-app-notice-info: #dedede;
+  --color-app-notice-warn: #f9bccb;
+  --color-app-notice-danger: #ead8cf;
+  --color-app-notice-ok: #d6e8d6;
+  --color-app-warn-ink: #1e1e1e;
+  --color-app-danger-ink: #7d4a35;
+  --color-app-ok-ink: #226b22;
+  --color-app-admin: #1e1e1e;
+  --color-app-admin-ink: #fefefe;
+
+  /* Shape: square */
+  --radius-app-md: 0px;
+  --radius-app-lg: 0px;
+  --radius-app-xl: 0px;
+  --radius-app-pill: 0px;
+  --radius-app-card: 0px;
+  --radius-app-box: 0px;
+  --radius-app-chip: 0px;
+  --t-field-radius: 0px;
+
+  /* Type */
+  --font-sans: "Inter Tight", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Inter Tight", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --t-heading-weight: 500;
+  --t-heading-tracking: -0.045em;
+  --t-title-size: 30px;
+  --t-title-sm-size: 20px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --t-label-case: uppercase;
+  --t-label-tracking: 0.04em;
+
+  /* Depth: an ink line inside a double frame (2px grey, 1px ink); no shadows */
+  --t-card-edge: #1e1e1e;
+  --t-card-shadow: 0 0 0 2px #dedede, 0 0 0 3px #1e1e1e;
+  --t-menu-edge: #1e1e1e;
+  --t-menu-shadow: 0 0 0 2px #dedede, 0 0 0 3px #1e1e1e;
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: -0.01em;
+  --t-btn-weight: 500;
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: #f386a1;
+  --t-ghost-edge: #1e1e1e;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: #fefefe;
+  --t-row-btn-shadow: inset 0 0 0 1px #1e1e1e;
+  --t-switch-on: #f386a1;
+  --t-switch-knob: #fefefe;
+  --t-danger: #7d4a35;
+  --t-danger-ink: #fefefe;
+  --t-danger-shadow: 0 0 #0000;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #f386a1;
+  --t-tab-radius: 0px;
+  --t-tab-track: #dedede;
+  --t-tab-on: #1e1e1e;
+  --t-tab-on-ink: #fefefe;
+  --t-tab-on-shadow: 0 0 #0000;
+  --t-chip-ring: 0 0 #0000;
+  --t-chip-ok: #2f8a2f;
+  --t-chip-ok-ink: #fefefe;
+  --t-chip-warn: #f386a1;
+  --t-chip-warn-ink: #1e1e1e;
+  --t-chip-danger: #7d4a35;
+  --t-chip-danger-ink: #fefefe;
+  --t-chip-info: #3a67a8;
+  --t-chip-info-ink: #fefefe;
+  --t-notice-ring: inset 0 0 0 1px #1e1e1e;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #fefefe;
+  --t-rail-edge: #1e1e1e;
+  --t-rail-radius: 0px;
+  --t-rail-shadow: 0 0 0 2px #dedede, 0 0 0 3px #1e1e1e;
+  --t-rail-ink: #1e1e1e;
+  --t-rail-hover: #dedede;
+  --t-rail-hover-ink: #1e1e1e;
+  --t-rail-rule: #1e1e1e;
+  --t-rail-item-radius: 0px;
+  --t-rail-active: #1e1e1e;
+  --t-rail-active-ink: #fefefe;
+  --t-rail-active-shadow: 0 0 #0000;
+  --t-admin-rail-edge: #1e1e1e;
+  --t-admin-active: #f386a1;
+  --t-admin-active-ink: #1e1e1e;
+  --t-admin-bar-edge: inset 0 -4px 0 #f386a1;
+  --t-admin-badge: #f386a1;
+  --t-admin-badge-ink: #1e1e1e;
+}
+
+/* Its dark side (Account → Interface → «Dark theme»): the dark chapter — ink page, light lines. */
+[data-app-theme="bitmap-grotesk-2"][data-theme="dark"],
+[data-app-theme="bitmap-grotesk-2"] [data-theme="dark"] {
+  --color-white: #1e1e1e;
+  --color-app-bg: #1e1e1e;
+  --color-app-plane: #141414;
+  --color-app-hover: #2b2b2b;
+  --color-app-button: #353535;
+  --color-app-foreground: #fefefe;
+  --color-app-ink-muted: #d0d0d0;
+  --color-app-ink-soft: #8a8a8a;
+  --color-app-muted: #a8a8a8;
+  --color-app-edge: #4a4a4a;
+  --color-app-rule: #c4c4c4;
+  --color-app-input-edge: #c4c4c4;
+  --color-app-primary: #fefefe;
+  --color-app-primary-ink: #1e1e1e;
+  --color-app-info: #24364f;
+  --color-app-navy: #a9c3ea;
+  --color-app-tab-active: #5a2b38;
+  --color-app-notice-info: #2b2b2b;
+  --color-app-notice-warn: #4d2530;
+  --color-app-notice-danger: #3d2a22;
+  --color-app-notice-ok: #1f3a1f;
+  --color-app-warn-ink: #f8b4c5;
+  --color-app-danger-ink: #e0a78f;
+  --color-app-ok-ink: #8fd18f;
+  --color-app-admin: #000000;
+  --t-card-edge: #c4c4c4;
+  --t-card-shadow: 0 0 0 2px #2b2b2b, 0 0 0 3px #c4c4c4;
+  --t-menu-edge: #c4c4c4;
+  --t-menu-shadow: 0 0 0 2px #2b2b2b, 0 0 0 3px #c4c4c4;
+  --t-ghost-edge: #c4c4c4;
+  --t-row-btn: #1e1e1e;
+  --t-row-btn-shadow: inset 0 0 0 1px #c4c4c4;
+  --t-tab-track: #353535;
+  --t-tab-on: #fefefe;
+  --t-tab-on-ink: #1e1e1e;
+  --t-notice-ring: inset 0 0 0 1px #c4c4c4;
+  --t-rail-bg: #1e1e1e;
+  --t-rail-edge: #c4c4c4;
+  --t-rail-shadow: 0 0 0 2px #2b2b2b, 0 0 0 3px #c4c4c4;
+  --t-rail-ink: #fefefe;
+  --t-rail-hover: #353535;
+  --t-rail-hover-ink: #fefefe;
+  --t-rail-rule: #c4c4c4;
+  --t-rail-active: #fefefe;
+  --t-rail-active-ink: #1e1e1e;
+}
+
+/* A card whose title is its first line gets a window's title bar: the title goes into a black band, in mono
+   capitals (not in a card laid out as a row). (The offsets undo the padding of the kit's `card`: 20px sides, 18px top.) */
+[data-app-theme="bitmap-grotesk-2"] .app-card:not(.flex, .inline-flex) > .app-title-sm:first-child {
+  margin: -18px -20px 6px;
+  padding: 9px 20px;
+  background: var(--color-app-foreground);
+  color: var(--color-white);
+  font-family: var(--t-data-font);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+/* Labels are monospace: status, table headers and cells, the admin badge. */
+[data-app-theme="bitmap-grotesk-2"] :is(.app-chip, .app-th, .app-admin-badge, td) {
+  font-family: var(--t-data-font);
+}
+[data-app-theme="bitmap-grotesk-2"] .app-chip {
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+}
+/* The primary button answers a pointer by turning pink — with ink letters. */
+[data-app-theme="bitmap-grotesk-2"] .app-btn-primary:hover:not(:disabled) {
+  color: #1e1e1e;
+  box-shadow: inset 0 0 0 1px #1e1e1e;
+}

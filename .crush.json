@@ -1,0 +1,6 @@
+{
+  "$schema": "https://charm.land/crush.json",
+  "mcp": {
+    "apiway": { "type": "http", "url": "https://apiway.ai/api/mcp" }
+  }
+}

@@ -1,0 +1,195 @@
+/*
+ * «Fashion masthead». Pure black and white: a white page, 1px hairlines, no corners and no shadows, serif
+ * titles, and small spaced capitals for every label, tab and button. The action is a solid black block.
+ * Pairs with the website style `fashion-masthead`.
+ */
+[data-app-theme="fashion-masthead"] {
+  /* Surfaces and ink */
+  --color-white: #ffffff;
+  --color-app-bg: #ffffff;
+  --color-app-plane: #ffffff;
+  --color-app-hover: #f3f3f3;
+  --color-app-button: #f0f0f0;
+  --color-app-foreground: #000000;
+  --color-app-ink-muted: #4a4a4a;
+  --color-app-ink-soft: #8c8c8c;
+  --color-app-muted: #666666;
+  --color-app-edge: #dcdcdc;
+  --color-app-rule: #cfcfcf;
+  --color-app-input-edge: #cfcfcf;
+  --color-app-primary: #000000;
+  --color-app-primary-ink: #ffffff;
+  --color-app-accent: #000000;
+
+  /* Status and notices: black, white and one red */
+  --color-app-ok: #000000;
+  --color-app-warn: #8c8c8c;
+  --color-app-danger-soft: #b3261e;
+  --color-app-info: #f0f0f0;
+  --color-app-navy: #000000;
+  --color-app-tab-active: #f0f0f0;
+  --color-app-notice-info: #f3f3f3;
+  --color-app-notice-warn: #f3f3f3;
+  --color-app-notice-danger: #fbf1f0;
+  --color-app-notice-ok: #f3f3f3;
+  --color-app-warn-ink: #000000;
+  --color-app-danger-ink: #b3261e;
+  --color-app-ok-ink: #000000;
+  --color-app-admin: #000000;
+  --color-app-admin-ink: #ffffff;
+
+  /* Shape: square */
+  --radius-app-md: 0px;
+  --radius-app-lg: 0px;
+  --radius-app-xl: 0px;
+  --radius-app-pill: 0px;
+  --radius-app-card: 0px;
+  --radius-app-box: 0px;
+  --radius-app-chip: 0px;
+  --t-field-radius: 0px;
+
+  /* Type */
+  --font-sans: "Commissioner", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Prata", Georgia, serif;
+  --t-heading-weight: 400;
+  --t-heading-tracking: 0;
+  --t-title-size: 32px;
+  --t-title-sm-size: 24px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: inherit;
+  --t-label-case: uppercase;
+  --t-label-tracking: 0.14em;
+
+  /* Depth: hairlines only */
+  --t-card-edge: #dcdcdc;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: #000000;
+  --t-menu-shadow: 0 0 #0000;
+
+  /* Buttons */
+  --t-btn-case: uppercase;
+  --t-btn-tracking: 0.14em;
+  --t-btn-weight: 500;
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: #333333;
+  --t-ghost-edge: #000000;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: #ffffff;
+  --t-row-btn-shadow: inset 0 0 0 1px #000000;
+  --t-switch-on: #000000;
+  --t-switch-knob: #ffffff;
+  --t-danger: #b3261e;
+  --t-danger-ink: #ffffff;
+  --t-danger-shadow: 0 0 #0000;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #000000;
+  --t-tab-radius: 0px;
+  --t-tab-track: #f0f0f0;
+  --t-tab-on: #000000;
+  --t-tab-on-ink: #ffffff;
+  --t-tab-on-shadow: 0 0 #0000;
+  --t-chip-ring: inset 0 0 0 1px currentColor;
+  --t-chip-ok: #000000;
+  --t-chip-ok-ink: #ffffff;
+  --t-chip-warn: #ffffff;
+  --t-chip-warn-ink: #000000;
+  --t-chip-danger: #ffffff;
+  --t-chip-danger-ink: #b3261e;
+  --t-chip-info: #f0f0f0;
+  --t-chip-info-ink: #4a4a4a;
+  --t-notice-ring: inset 0 0 0 1px #dcdcdc;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #ffffff;
+  --t-rail-edge: #dcdcdc;
+  --t-rail-radius: 0px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #666666;
+  --t-rail-hover: #f3f3f3;
+  --t-rail-hover-ink: #000000;
+  --t-rail-rule: #dcdcdc;
+  --t-rail-item-radius: 0px;
+  --t-rail-active: #ffffff;
+  --t-rail-active-ink: #000000;
+  --t-rail-active-shadow: inset 2px 0 0 #000000;
+  --t-admin-rail-edge: #000000;
+  --t-admin-active: #ffffff;
+  --t-admin-active-ink: #000000;
+  --t-admin-bar-edge: 0 0 #0000;
+  --t-admin-badge: #ffffff;
+  --t-admin-badge-ink: #000000;
+}
+
+/* Its dark side (Account → Interface → «Dark theme»): the negative. */
+[data-app-theme="fashion-masthead"][data-theme="dark"],
+[data-app-theme="fashion-masthead"] [data-theme="dark"] {
+  --color-white: #000000;
+  --color-app-bg: #000000;
+  --color-app-plane: #000000;
+  --color-app-hover: #141414;
+  --color-app-button: #000000;
+  --color-app-foreground: #ffffff;
+  --color-app-ink-muted: #c4c4c4;
+  --color-app-ink-soft: #7d7d7d;
+  --color-app-muted: #a6a6a6;
+  --color-app-edge: #333333;
+  --color-app-rule: #474747;
+  --color-app-input-edge: #474747;
+  --color-app-primary: #ffffff;
+  --color-app-primary-ink: #000000;
+  --color-app-accent: #ffffff;
+  --color-app-ok: #ffffff;
+  --color-app-info: #000000;
+  --color-app-navy: #ffffff;
+  --color-app-tab-active: #000000;
+  --color-app-notice-info: #141414;
+  --color-app-notice-warn: #141414;
+  --color-app-notice-danger: #2a1210;
+  --color-app-notice-ok: #141414;
+  --color-app-warn-ink: #ffffff;
+  --color-app-danger-ink: #ff8a80;
+  --color-app-ok-ink: #ffffff;
+  --color-app-admin: #000000;
+  --t-card-edge: #333333;
+  --t-menu-edge: #ffffff;
+  --t-btn-hover: #d9d9d9;
+  --t-ghost-edge: #ffffff;
+  --t-row-btn: #000000;
+  --t-row-btn-shadow: inset 0 0 0 1px #ffffff;
+  --t-switch-on: #ffffff;
+  --t-switch-knob: #7d7d7d;
+  --t-tab-line: #ffffff;
+  --t-tab-track: #000000;
+  --t-tab-on: #ffffff;
+  --t-tab-on-ink: #000000;
+  --t-chip-ok: #ffffff;
+  --t-chip-ok-ink: #000000;
+  --t-chip-warn: #000000;
+  --t-chip-warn-ink: #ffffff;
+  --t-chip-danger: #000000;
+  --t-chip-danger-ink: #ff8a80;
+  --t-chip-info: #000000;
+  --t-chip-info-ink: #c4c4c4;
+  --t-notice-ring: inset 0 0 0 1px #333333;
+  --t-rail-bg: #000000;
+  --t-rail-edge: #333333;
+  --t-rail-ink: #a6a6a6;
+  --t-rail-hover: #141414;
+  --t-rail-hover-ink: #ffffff;
+  --t-rail-rule: #333333;
+  --t-rail-active: #000000;
+  --t-rail-active-ink: #ffffff;
+  --t-rail-active-shadow: inset 2px 0 0 #ffffff;
+  --t-admin-rail-edge: #333333;
+}
+
+/* Small spaced capitals — buttons, tabs and status read as labels, a step smaller than the text. */
+[data-app-theme="fashion-masthead"] :is(.app-btn, .app-tab-link, .app-chip, .app-tab-track > *) {
+  font-size: 12px;
+}
+[data-app-theme="fashion-masthead"] :is(.app-tab-link, .app-chip, .app-tab-track > *) {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}

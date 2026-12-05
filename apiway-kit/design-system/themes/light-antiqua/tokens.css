@@ -1,0 +1,204 @@
+/*
+ * «Light antiqua». Warm paper page, lighter paper cards with a hairline and a soft low shadow, a green-black
+ * button with 8px corners, large old-style serif headings over a plain sans, deep green for what is selected.
+ * Pairs with the website style `light-antiqua`.
+ */
+[data-app-theme="light-antiqua"] {
+  /* Surfaces and ink */
+  --color-white: #f8f5ee;
+  --color-app-bg: #f8f5ee;
+  --color-app-plane: #efeadf;
+  --color-app-hover: #efede6;
+  --color-app-button: #e6e4de;
+  --color-app-foreground: #1d2420;
+  --color-app-ink-muted: #434943;
+  --color-app-ink-soft: #8f928b;
+  --color-app-muted: #626860;
+  --color-app-edge: #dcd6c8;
+  --color-app-rule: #c1bdb0;
+  --color-app-input-edge: #c1bdb0;
+  --color-app-primary: #1d2420;
+  --color-app-primary-ink: #f8f5ee;
+  --color-app-accent: #2f5d4e;
+
+  /* Status and notices */
+  --color-app-ok: #2f9e5b;
+  --color-app-warn: #dfa02e;
+  --color-app-danger-soft: #d8452b;
+  --color-app-info: #e0e3db;
+  --color-app-navy: #23463a;
+  --color-app-tab-active: #d0d7ce;
+  --color-app-notice-info: #e0e3db;
+  --color-app-notice-warn: #f4e7cf;
+  --color-app-notice-danger: #f4e0d7;
+  --color-app-notice-ok: #e0ebdc;
+  --color-app-warn-ink: #8a5a00;
+  --color-app-danger-ink: #b3341d;
+  --color-app-ok-ink: #1f6b3f;
+  --color-app-admin: #1d2420;
+  --color-app-admin-ink: #f8f5ee;
+
+  /* Shape */
+  --radius-app-md: 6px;
+  --radius-app-lg: 8px;
+  --radius-app-xl: 10px;
+  --radius-app-pill: 8px;
+  --radius-app-card: 12px;
+  --radius-app-box: 10px;
+  --radius-app-chip: 999px;
+  --t-field-radius: 8px;
+
+  /* Type */
+  --font-sans: "Golos Text", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Cormorant Garamond", Georgia, serif;
+  --t-heading-weight: 500;
+  --t-heading-tracking: 0;
+  --t-title-size: 34px;
+  --t-title-sm-size: 26px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: inherit;
+  --t-label-case: none;
+  --t-label-tracking: normal;
+
+  /* Depth */
+  --t-card-edge: #dcd6c8;
+  --t-card-shadow: 0 12px 30px -22px rgba(29, 36, 32, 0.3);
+  --t-menu-edge: #c1bdb0;
+  --t-menu-shadow: 0 18px 40px -18px rgba(29, 36, 32, 0.32);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: normal;
+  --t-btn-weight: 500;
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: #404541;
+  --t-ghost-edge: #c1bdb0;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: #e6e4de;
+  --t-row-btn-shadow: 0 0 #0000;
+  --t-switch-on: #2f5d4e;
+  --t-switch-knob: #ffffff;
+  --t-danger: #c93a22;
+  --t-danger-ink: #ffffff;
+  --t-danger-shadow: 0 0 #0000;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #2f5d4e;
+  --t-tab-radius: 8px;
+  --t-tab-track: #e6e4de;
+  --t-tab-on: #f8f5ee;
+  --t-tab-on-ink: #1d2420;
+  --t-tab-on-shadow: 0 0 0 1px #dcd6c8;
+  --t-chip-ring: 0 0 #0000;
+  --t-chip-ok: #d8e7d6;
+  --t-chip-ok-ink: #1f6b3f;
+  --t-chip-warn: #f3e4c8;
+  --t-chip-warn-ink: #8a5a00;
+  --t-chip-danger: #f3d9cf;
+  --t-chip-danger-ink: #b3341d;
+  --t-chip-info: #d8ddd4;
+  --t-chip-info-ink: #23463a;
+  --t-notice-ring: 0 0 #0000;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #f8f5ee;
+  --t-rail-edge: #dcd6c8;
+  --t-rail-radius: 14px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #626860;
+  --t-rail-hover: #efede6;
+  --t-rail-hover-ink: #1d2420;
+  --t-rail-rule: #c1bdb0;
+  --t-rail-item-radius: 8px;
+  --t-rail-active: #e6e4de;
+  --t-rail-active-ink: #1d2420;
+  --t-rail-active-shadow: 0 0 #0000;
+  --t-admin-rail-edge: #1d2420;
+  --t-admin-active: #2f5d4e;
+  --t-admin-active-ink: #ffffff;
+  --t-admin-bar-edge: 0 0 #0000;
+  --t-admin-badge: #2f5d4e;
+  --t-admin-badge-ink: #ffffff;
+}
+
+/* Its dark side (Account → Interface → «Dark theme»). */
+[data-app-theme="light-antiqua"][data-theme="dark"],
+[data-app-theme="light-antiqua"] [data-theme="dark"] {
+  /* Surfaces and ink */
+  --color-white: #1e2622;
+  --color-app-bg: #29302c;
+  --color-app-plane: #141a17;
+  --color-app-hover: #2d3430;
+  --color-app-button: #3a403b;
+  --color-app-foreground: #f3efe6;
+  --color-app-ink-muted: #c2c4bb;
+  --color-app-ink-soft: #757b74;
+  --color-app-muted: #9aa097;
+  --color-app-edge: #2f3a34;
+  --color-app-rule: #4a534d;
+  --color-app-input-edge: #4a534d;
+  --color-app-primary: #f3efe6;
+  --color-app-primary-ink: #141a17;
+  --color-app-accent: #7fb39e;
+
+  /* Status and notices */
+  --color-app-ok: #4cc38a;
+  --color-app-warn: #e8b34a;
+  --color-app-danger-soft: #ff7a6b;
+  --color-app-info: #31423b;
+  --color-app-navy: #a5cabb;
+  --color-app-tab-active: #394d45;
+  --color-app-notice-info: #31423b;
+  --color-app-notice-warn: #4e482c;
+  --color-app-notice-danger: #4b3731;
+  --color-app-notice-ok: #274537;
+  --color-app-warn-ink: #f2c66a;
+  --color-app-danger-ink: #ff9e8c;
+  --color-app-ok-ink: #7ad49a;
+  --color-app-admin: #0b0e0d;
+  --color-app-admin-ink: #ffffff;
+
+  /* Depth */
+  --t-card-edge: #2f3a34;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: #4a534d;
+  --t-menu-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.65);
+
+  /* Buttons */
+  --t-btn-hover: #cfcdc5;
+  --t-ghost-edge: #4a534d;
+  --t-row-btn: #3a403b;
+  --t-switch-on: #7fb39e;
+  --t-danger: #d8452b;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #7fb39e;
+  --t-tab-track: #3a403b;
+  --t-tab-on: #494e49;
+  --t-tab-on-ink: #f3efe6;
+  --t-tab-on-shadow: 0 0 #0000;
+  --t-chip-ok: #294c3b;
+  --t-chip-ok-ink: #7ad49a;
+  --t-chip-warn: #574d2d;
+  --t-chip-warn-ink: #f2c66a;
+  --t-chip-danger: #543a34;
+  --t-chip-danger-ink: #ff9e8c;
+  --t-chip-info: #354840;
+  --t-chip-info-ink: #a5cabb;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #1e2622;
+  --t-rail-edge: #2f3a34;
+  --t-rail-ink: #9aa097;
+  --t-rail-hover: #2d3430;
+  --t-rail-hover-ink: #f3efe6;
+  --t-rail-rule: #4a534d;
+  --t-rail-active: #3a403b;
+  --t-rail-active-ink: #f3efe6;
+  --t-admin-rail-edge: #0b0e0d;
+  --t-admin-active: #7fb39e;
+  --t-admin-active-ink: #141a17;
+  --t-admin-badge: #7fb39e;
+  --t-admin-badge-ink: #141a17;
+}

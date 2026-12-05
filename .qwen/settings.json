@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "apiway": { "httpUrl": "https://apiway.ai/api/mcp" }
+  }
+}

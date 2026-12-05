@@ -1,0 +1,147 @@
+/*
+ * «Black glass». Dark by nature and monochrome: a black page with a cool silver light behind the work area,
+ * panels of smoked blurred glass with a white rim, and ONE bright thing — the solid white button.
+ * Pairs with the website style `glass-black`. It is also the dark side of «White glass».
+ * The «Dark theme» switch has nothing to do here — hide it.
+ */
+[data-app-theme="glass-black"],
+[data-app-theme="glass-black"][data-theme="dark"],
+[data-app-theme="glass-black"] [data-theme="dark"],
+[data-app-theme="glass-white"][data-theme="dark"],
+[data-app-theme="glass-white"] [data-theme="dark"],
+[data-app-theme="apiway"][data-theme="dark"],
+[data-app-theme="apiway"] [data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Glass (themes/base.css → «Glass») */
+  --t-backdrop: 
+    radial-gradient(64vw 76vh at 60% 26%, rgba(213, 219, 228, 0.26), transparent 70%),
+    radial-gradient(46vw 62vh at 4% 80%, rgba(163, 177, 198, 0.22), transparent 70%),
+    radial-gradient(46vw 60vh at 98% 96%, rgba(213, 219, 228, 0.24), transparent 70%), #050506;
+  --t-glass-fill: linear-gradient(160deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.05) 40%), rgba(0, 0, 0, 0.34);
+  --t-glass-fill-strong: rgba(22, 23, 26, 0.93);
+  --t-glass-solid: rgba(27, 28, 31, 0.94);
+  --t-glass-filter: blur(24px) saturate(160%);
+  --t-glass-rim: inset 0 0 0 1px rgba(255, 255, 255, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+
+  /* Surfaces and ink. --color-white is what a hand-made panel without the glass hook gets: nearly solid. */
+  --color-white: #1a1b1e;
+  --color-app-bg: #1f2024;
+  --color-app-plane: #050506;
+  --color-app-hover: rgba(255, 255, 255, 0.07);
+  --color-app-button: rgba(255, 255, 255, 0.11);
+  --color-app-foreground: #ffffff;
+  --color-app-ink-muted: #d6d8de;
+  --color-app-ink-soft: #7c7f88;
+  --color-app-muted: #9c9fa8;
+  --color-app-edge: rgba(255, 255, 255, 0.12);
+  --color-app-rule: rgba(255, 255, 255, 0.18);
+  --color-app-input-edge: rgba(255, 255, 255, 0.18);
+  --color-app-primary: #ffffff;
+  --color-app-primary-ink: #050506;
+  --color-app-accent: #d5dbe4;
+  --t-field-bg: rgba(255, 255, 255, 0.06);
+  --t-field-hover: rgba(255, 255, 255, 0.1);
+
+  /* Status and notices: faint films; colour only where it means something */
+  --color-app-ok: #7be08a;
+  --color-app-warn: #e9c46a;
+  --color-app-danger-soft: #ff6b6b;
+  --color-app-info: rgba(213, 219, 228, 0.16);
+  --color-app-navy: #dbe3ee;
+  --color-app-tab-active: rgba(255, 255, 255, 0.14);
+  --color-app-notice-info: rgba(213, 219, 228, 0.13);
+  --color-app-notice-warn: rgba(233, 196, 106, 0.14);
+  --color-app-notice-danger: rgba(255, 107, 107, 0.16);
+  --color-app-notice-ok: rgba(123, 224, 138, 0.13);
+  --color-app-warn-ink: #eccf85;
+  --color-app-danger-ink: #ff9a9a;
+  --color-app-ok-ink: #9be8a6;
+  --color-app-admin: #1a1b1e;
+  --color-app-admin-ink: #ffffff;
+
+  /* Shape */
+  --radius-app-md: 8px;
+  --radius-app-lg: 10px;
+  --radius-app-xl: 12px;
+  --radius-app-pill: 12px;
+  --radius-app-card: 24px;
+  --radius-app-box: 14px;
+  --radius-app-chip: 8px;
+  --t-field-radius: 12px;
+
+  /* Type */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Wix Madefor Display", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-weight: 600;
+  --t-heading-tracking: -0.03em;
+  --t-title-size: 22px;
+  --t-title-sm-size: 17px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: inherit;
+  --t-label-case: none;
+  --t-label-tracking: normal;
+
+  /* Depth */
+  --t-card-edge: transparent;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: transparent;
+  --t-menu-shadow: 0 30px 70px rgba(0, 0, 0, 0.7);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: normal;
+  --t-btn-weight: 500;
+  --t-btn-image: linear-gradient(180deg, #ffffff, #d5dbe4);
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: linear-gradient(180deg, #ffffff, #e6eaf0);
+  --t-ghost-edge: rgba(255, 255, 255, 0.2);
+  --t-ghost-ink: #ffffff;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: rgba(255, 255, 255, 0.08);
+  --t-row-btn-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+  --t-switch-on: #ffffff;
+  --t-switch-knob: #6f737c;
+  --t-danger: rgba(255, 107, 107, 0.2);
+  --t-danger-ink: #ffb0b0;
+  --t-danger-shadow: inset 0 0 0 1px rgba(255, 107, 107, 0.6);
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #ffffff;
+  --t-tab-radius: 12px;
+  --t-tab-track: rgba(255, 255, 255, 0.07);
+  --t-tab-on: #ffffff;
+  --t-tab-on-ink: #050506;
+  --t-tab-on-shadow: 0 0 #0000;
+  --t-chip-ring: inset 0 0 0 1px color-mix(in srgb, currentColor 32%, transparent);
+  --t-chip-ok: rgba(123, 224, 138, 0.14);
+  --t-chip-ok-ink: #9be8a6;
+  --t-chip-warn: rgba(233, 196, 106, 0.14);
+  --t-chip-warn-ink: #eccf85;
+  --t-chip-danger: rgba(255, 107, 107, 0.16);
+  --t-chip-danger-ink: #ff9a9a;
+  --t-chip-info: rgba(198, 210, 227, 0.14);
+  --t-chip-info-ink: #dbe3ee;
+  --t-notice-ring: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+
+  /* The rail (smoked glass) and the admin bar */
+  --t-rail-bg: transparent;
+  --t-rail-edge: transparent;
+  --t-rail-radius: 22px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #9c9fa8;
+  --t-rail-hover: rgba(255, 255, 255, 0.09);
+  --t-rail-hover-ink: #ffffff;
+  --t-rail-rule: rgba(255, 255, 255, 0.18);
+  --t-rail-item-radius: 12px;
+  --t-rail-active: #ffffff;
+  --t-rail-active-ink: #050506;
+  --t-rail-active-shadow: 0 0 #0000;
+  --t-admin-rail-edge: rgba(255, 255, 255, 0.16);
+  --t-admin-active: #ffffff;
+  --t-admin-active-ink: #050506;
+  --t-admin-bar-edge: inset 0 -1px 0 rgba(255, 255, 255, 0.22);
+  --t-admin-badge: #ffffff;
+  --t-admin-badge-ink: #050506;
+}

@@ -1,0 +1,188 @@
+/*
+ * The FIRST version of this look, kept beside the reworked `playful-tech`.
+ * «Cream studio» Warm cream page, white cards boxed in near-black hairlines, square
+ * corners everywhere, ONE pink button in capitals with a hard offset shadow, serif headings over Inter.
+ * Pairs with the website style `playful-tech-2`.
+ */
+[data-app-theme="playful-tech-2"] {
+  /* Surfaces and ink */
+  --color-white: #ffffff;
+  --color-app-bg: #ffffff;
+  --color-app-plane: #f7f4ef;
+  --color-app-hover: #f3eee6;
+  --color-app-button: #ebe5da;
+  --color-app-foreground: #140206;
+  --color-app-ink-muted: #4f4245;
+  --color-app-ink-soft: #8a7c7e;
+  --color-app-muted: #6f6363;
+  --color-app-edge: #ddd4c7;
+  --color-app-rule: #140206;
+  --color-app-input-edge: #140206;
+  --color-app-primary: #ff6183;
+  --color-app-primary-ink: #140206;
+  --color-app-accent: #ff6183;
+
+  /* Status and notices */
+  --color-app-ok: #3fbf74;
+  --color-app-warn: #ffc53d;
+  --color-app-danger-soft: #f2594b;
+  --color-app-info: #dfe8ff;
+  --color-app-navy: #1d2a6b;
+  --color-app-tab-active: #ffd3dd;
+  --color-app-notice-info: #e6ecff;
+  --color-app-notice-warn: #ffefbf;
+  --color-app-notice-danger: #ffdfd9;
+  --color-app-notice-ok: #dcf5e3;
+  --color-app-warn-ink: #8a5400;
+  --color-app-danger-ink: #b3261a;
+  --color-app-ok-ink: #17753c;
+  --color-app-admin: #140206;
+  --color-app-admin-ink: #f7f4ef;
+
+  /* Shape: square */
+  --radius-app-md: 0px;
+  --radius-app-lg: 0px;
+  --radius-app-xl: 0px;
+  --radius-app-pill: 0px;
+  --radius-app-card: 0px;
+  --radius-app-box: 0px;
+  --radius-app-chip: 0px;
+
+  /* Type */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Instrument Serif", "Playfair Display", Georgia, serif;
+  --t-heading-weight: 400;
+  --t-heading-tracking: -0.01em;
+  --t-title-size: 30px;
+  --t-title-sm-size: 23px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: inherit;
+  --t-label-case: uppercase;
+  --t-label-tracking: 0.06em;
+
+  /* Depth: ink hairlines; a hard offset shadow under what floats or should be pressed */
+  --t-card-edge: #140206;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: #140206;
+  --t-menu-shadow: 4px 4px 0 #140206;
+
+  /* Buttons */
+  --t-btn-case: uppercase;
+  --t-btn-tracking: 0.05em;
+  --t-btn-weight: 500;
+  --t-btn-shadow: inset 0 0 0 1px #140206, 3px 3px 0 #140206;
+  --t-btn-hover: #ff7d99;
+  --t-ghost-edge: #140206;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: #ffffff;
+  --t-row-btn-shadow: inset 0 0 0 1px #140206;
+  --t-switch-on: #ff6183;
+  --t-switch-knob: #ffffff;
+  --t-danger: #f2594b;
+  --t-danger-ink: #140206;
+  --t-danger-shadow: inset 0 0 0 1px #140206, 3px 3px 0 #140206;
+  --t-tab-track: #ebe5da;
+  --t-tab-on: #140206;
+  --t-tab-on-ink: #f7f4ef;
+  --t-tab-on-shadow: 0 0 #0000;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #ff6183;
+  --t-tab-radius: 0px;
+  --t-chip-ring: inset 0 0 0 1px #140206;
+  --t-chip-ok: #b9f0cb;
+  --t-chip-ok-ink: #140206;
+  --t-chip-warn: #ffd866;
+  --t-chip-warn-ink: #140206;
+  --t-chip-danger: #ff9c8f;
+  --t-chip-danger-ink: #140206;
+  --t-chip-info: #cfdcff;
+  --t-chip-info-ink: #140206;
+  --t-notice-ring: inset 0 0 0 1px #140206;
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #ffffff;
+  --t-rail-edge: #140206;
+  --t-rail-radius: 0px;
+  --t-rail-shadow: 3px 3px 0 #140206;
+  --t-rail-ink: #140206;
+  --t-rail-hover: #f3eee6;
+  --t-rail-hover-ink: #140206;
+  --t-rail-rule: #140206;
+  --t-rail-item-radius: 0px;
+  --t-rail-active: #ff6183;
+  --t-rail-active-ink: #140206;
+  --t-rail-active-shadow: inset 0 0 0 1px #140206;
+  --t-admin-rail-edge: #140206;
+  --t-admin-active: #ff6183;
+  --t-admin-active-ink: #140206;
+  --t-admin-bar-edge: 0 0 #0000;
+  --t-admin-badge: #ff6183;
+  --t-admin-badge-ink: #140206;
+}
+
+/* A product in Russian (any Cyrillic language — the page's `lang`): Instrument Serif has no such letters, so the
+   WHOLE heading is set in Playfair Display — one face for letters, digits and Latin names — a step smaller,
+   because it runs wider. The site's style pairs the same way (site-core's fonts-table.ts). */
+[data-app-theme="playful-tech-2"]:is(:lang(ru), :lang(uk), :lang(be), :lang(bg), :lang(sr), :lang(mk), :lang(kk)) {
+  --t-heading-font: "Playfair Display", Georgia, serif;
+  --t-title-size: 27px;
+  --t-title-sm-size: 20px;
+}
+
+/* Its dark side (Account → Interface → «Dark theme»): the same shapes on warm black. */
+[data-app-theme="playful-tech-2"][data-theme="dark"],
+[data-app-theme="playful-tech-2"] [data-theme="dark"] {
+  --color-white: #1c1517;
+  --color-app-bg: #1c1517;
+  --color-app-plane: #100b0c;
+  --color-app-hover: #271e20;
+  --color-app-button: #33282a;
+  --color-app-foreground: #f7f4ef;
+  --color-app-ink-muted: #c9bfc0;
+  --color-app-ink-soft: #94888a;
+  --color-app-muted: #a89c9e;
+  --color-app-edge: #3a2f31;
+  --color-app-rule: #7d6f71;
+  --color-app-input-edge: #7d6f71;
+  --color-app-primary: #ff6183;
+  --color-app-primary-ink: #140206;
+  --color-app-accent: #ff6183;
+  --color-app-info: #1f2850;
+  --color-app-navy: #c4d0ff;
+  --color-app-tab-active: #5a2633;
+  --color-app-notice-info: #1c2344;
+  --color-app-notice-warn: #3d300f;
+  --color-app-notice-danger: #45201b;
+  --color-app-notice-ok: #173323;
+  --color-app-warn-ink: #ffd466;
+  --color-app-danger-ink: #ffa398;
+  --color-app-ok-ink: #7fe0a0;
+  --color-app-admin: #000000;
+  --t-card-edge: #7d6f71;
+  --t-menu-edge: #7d6f71;
+  --t-menu-shadow: 4px 4px 0 #000000;
+  --t-btn-shadow: inset 0 0 0 1px #000000, 3px 3px 0 #000000;
+  --t-ghost-edge: #7d6f71;
+  --t-danger-shadow: inset 0 0 0 1px #000000, 3px 3px 0 #000000;
+  --t-tab-track: #100b0c;
+  --t-tab-on: #f7f4ef;
+  --t-tab-on-ink: #140206;
+  --t-row-btn: #271e20;
+  --t-row-btn-shadow: inset 0 0 0 1px #7d6f71;
+  --t-switch-knob: #f7f4ef;
+  --t-notice-ring: inset 0 0 0 1px #7d6f71;
+  --t-rail-bg: #1c1517;
+  --t-rail-edge: #7d6f71;
+  --t-rail-shadow: 3px 3px 0 #000000;
+  --t-rail-ink: #f7f4ef;
+  --t-rail-hover: #33282a;
+  --t-rail-hover-ink: #f7f4ef;
+  --t-rail-rule: #7d6f71;
+}
+
+/* Capitals read a size bigger — the buttons' letters step down. */
+[data-app-theme="playful-tech-2"] .app-btn {
+  font-size: 12px;
+}

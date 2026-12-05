@@ -1,0 +1,6 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "apiway": { "type": "remote", "url": "https://apiway.ai/api/mcp", "enabled": true }
+  }
+}

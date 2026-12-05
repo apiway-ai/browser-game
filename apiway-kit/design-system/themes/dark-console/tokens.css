@@ -1,0 +1,135 @@
+/*
+ * «Dark console». Dark by nature: a cool near-black page, slightly lighter cards split by hairlines, no
+ * shadows, a lime button with a dark label, lime for marks, monospace for data, labels and buttons.
+ * Pairs with the website style `dark-console`. The «Dark theme» switch has nothing to do here — hide it.
+ */
+[data-app-theme="dark-console"],
+[data-app-theme="dark-console"][data-theme="dark"],
+[data-app-theme="dark-console"] [data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Surfaces and ink */
+  --color-white: #171a20;
+  --color-app-bg: #22252b;
+  --color-app-plane: #111317;
+  --color-app-hover: #26292f;
+  --color-app-button: #33363c;
+  --color-app-foreground: #f2f4f7;
+  --color-app-ink-muted: #c7ccd4;
+  --color-app-ink-soft: #7a808a;
+  --color-app-muted: #a4abb8;
+  --color-app-edge: #272b33;
+  --color-app-rule: #43474e;
+  --color-app-input-edge: #43474e;
+  --color-app-primary: #c8e64a;
+  --color-app-primary-ink: #111317;
+  --color-app-accent: #c8e64a;
+
+  /* Status and notices */
+  --color-app-ok: #4cc38a;
+  --color-app-warn: #e8b34a;
+  --color-app-danger-soft: #ff7a6b;
+  --color-app-info: #3a4328;
+  --color-app-navy: #d8ee80;
+  --color-app-tab-active: #49532c;
+  --color-app-notice-info: #3a4328;
+  --color-app-notice-warn: #493f2a;
+  --color-app-notice-danger: #452d2f;
+  --color-app-notice-ok: #223c35;
+  --color-app-warn-ink: #f2c66a;
+  --color-app-danger-ink: #ff9e8c;
+  --color-app-ok-ink: #7ad49a;
+  --color-app-admin: #0a0c0f;
+  --color-app-admin-ink: #ffffff;
+
+  /* Shape */
+  --radius-app-md: 4px;
+  --radius-app-lg: 6px;
+  --radius-app-xl: 6px;
+  --radius-app-pill: 6px;
+  --radius-app-card: 8px;
+  --radius-app-box: 6px;
+  --radius-app-chip: 4px;
+  --t-field-radius: 6px;
+
+  /* Type */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Golos Text", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-weight: 600;
+  --t-heading-tracking: -0.02em;
+  --t-title-size: 20px;
+  --t-title-sm-size: 16px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --t-label-case: uppercase;
+  --t-label-tracking: 0.04em;
+
+  /* Depth */
+  --t-card-edge: #272b33;
+  --t-card-shadow: 0 0 #0000;
+  --t-menu-edge: #43474e;
+  --t-menu-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.65);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: normal;
+  --t-btn-weight: 500;
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: #abc442;
+  --t-ghost-edge: #43474e;
+  --t-ghost-shadow: 0 0 #0000;
+  --t-row-btn: #33363c;
+  --t-row-btn-shadow: inset 0 0 0 1px #343944;
+  --t-switch-on: #c8e64a;
+  --t-switch-knob: #0e0f12;
+  --t-danger: #d8452b;
+  --t-danger-ink: #ffffff;
+  --t-danger-shadow: 0 0 #0000;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #c8e64a;
+  --t-tab-radius: 6px;
+  --t-tab-track: #33363c;
+  --t-tab-on: #272b33;
+  --t-tab-on-ink: #f2f4f7;
+  --t-tab-on-shadow: 0 0 #0000;
+  --t-chip-ring: inset 0 0 0 1px color-mix(in srgb, currentColor 30%, transparent);
+  --t-chip-ok: #244339;
+  --t-chip-ok-ink: #7ad49a;
+  --t-chip-warn: #52452c;
+  --t-chip-warn-ink: #f2c66a;
+  --t-chip-danger: #4f3132;
+  --t-chip-danger-ink: #ff9e8c;
+  --t-chip-info: #414b2a;
+  --t-chip-info-ink: #d8ee80;
+  --t-notice-ring: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+
+  /* The rail and the admin bar */
+  --t-rail-bg: #171a20;
+  --t-rail-edge: #272b33;
+  --t-rail-radius: 10px;
+  --t-rail-shadow: 0 0 #0000;
+  --t-rail-ink: #a4abb8;
+  --t-rail-hover: #26292f;
+  --t-rail-hover-ink: #f2f4f7;
+  --t-rail-rule: #43474e;
+  --t-rail-item-radius: 6px;
+  --t-rail-active: #232a1a;
+  --t-rail-active-ink: #c8e64a;
+  --t-rail-active-shadow: 0 0 #0000;
+  --t-admin-rail-edge: #0a0c0f;
+  --t-admin-active: #c8e64a;
+  --t-admin-active-ink: #111317;
+  --t-admin-bar-edge: inset 0 -1px 0 rgba(200, 230, 74, 0.4);
+  --t-admin-badge: #c8e64a;
+  --t-admin-badge-ink: #111317;
+}
+
+/* Labels are monospace: buttons, table headers, status. */
+[data-app-theme="dark-console"] :is(.app-btn, .app-th, .app-chip) {
+  font-family: var(--t-data-font);
+}
+[data-app-theme="dark-console"] .app-btn {
+  font-size: 13px;
+}

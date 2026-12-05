@@ -1,0 +1,145 @@
+/*
+ * «Apiway» — the look of Apiway itself as it is since the 2026-10 redesign (the Workspace, App Factory,
+ * Presentations): a near-white page with a soft pink light on the right edge and a peach one at the bottom, panels
+ * of clear white glass (a light gradient, a white rim, a low soft shadow — no blur), 28px corners, a solid black
+ * pill for the one action, Onest. The look a new app wears when the person named no other.
+ * Its dark side (Account → Interface → «Dark theme») is «Black glass» — see ../glass-black/tokens.css.
+ */
+[data-app-theme="apiway"] {
+  /* Glass (themes/base.css → «Glass») */
+  --t-backdrop: 
+    radial-gradient(60vw 70vh at 104% 30%, #ffe8f1, transparent 70%),
+    radial-gradient(64vw 60vh at 46% 112%, #ffecd2, transparent 70%),
+    radial-gradient(50vw 60vh at 10% 56%, #f0efed, transparent 70%), #fbfaf8;
+  --t-glass-fill: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.42) 45%, rgba(255, 255, 255, 0.62));
+  --t-glass-fill-strong: #ffffff;
+  --t-glass-solid: #ffffff;
+  --t-glass-filter: none;
+  --t-glass-rim: inset 0 0 0 1px rgba(255, 255, 255, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+
+  /* Surfaces and ink */
+  --color-white: #ffffff;
+  --color-app-bg: #ffffff;
+  --color-app-plane: #fbfaf8;
+  --color-app-hover: rgba(0, 0, 0, 0.04);
+  --color-app-button: #f0f0f0;
+  --color-app-foreground: #000000;
+  --color-app-ink-muted: #494947;
+  --color-app-ink-soft: #8f8f8a;
+  --color-app-muted: #777777;
+  --color-app-edge: rgba(0, 0, 0, 0.07);
+  --color-app-rule: rgba(0, 0, 0, 0.14);
+  --color-app-input-edge: rgba(0, 0, 0, 0.12);
+  --color-app-primary: #000000;
+  --color-app-primary-ink: #ffffff;
+  --color-app-accent: #000000;
+  --t-field-bg: #ffffff;
+  --t-field-hover: #ffffff;
+
+  /* Status and notices */
+  --color-app-ok: #2fb565;
+  --color-app-warn: #d98200;
+  --color-app-danger-soft: #e5352b;
+  --color-app-info: rgba(0, 0, 0, 0.05);
+  --color-app-navy: #000000;
+  --color-app-tab-active: #ffe8f1;
+  --color-app-notice-info: rgba(222, 233, 255, 0.82);
+  --color-app-notice-warn: rgba(255, 242, 210, 0.85);
+  --color-app-notice-danger: rgba(255, 228, 228, 0.85);
+  --color-app-notice-ok: rgba(222, 245, 230, 0.85);
+  --color-app-warn-ink: #8a5a00;
+  --color-app-danger-ink: #b81f2c;
+  --color-app-ok-ink: #17803a;
+  --color-app-admin: #000000;
+  --color-app-admin-ink: #ffffff;
+
+  /* Shape */
+  --radius-app-md: 8px;
+  --radius-app-lg: 10px;
+  --radius-app-xl: 12px;
+  --radius-app-pill: 150px;
+  --radius-app-card: 28px;
+  --radius-app-box: 22px;
+  --radius-app-chip: 150px;
+  --t-field-radius: 14px;
+
+  /* Type */
+  --font-sans: "Onest", var(--font-martian), "Martian Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-font: "Onest", var(--font-martian), "Martian Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-heading-weight: 500;
+  --t-heading-tracking: -0.025em;
+  --t-title-size: 26px;
+  --t-title-sm-size: 18px;
+  --t-small-size: 13px;
+  --t-body-tracking: normal;
+  --t-data-font: inherit;
+  --t-label-case: none;
+  --t-label-tracking: normal;
+
+  /* Depth: a white edge (the glass rim) and a cool soft shadow */
+  --t-card-edge: transparent;
+  --t-card-shadow: 0 10px 24px -14px rgb(20 24 28 / 0.3);
+  --t-menu-edge: transparent;
+  --t-menu-shadow: 0 1px 2px rgb(20 24 28 / 0.04), 0 14px 32px -16px rgb(20 24 28 / 0.3);
+
+  /* Buttons */
+  --t-btn-case: none;
+  --t-btn-tracking: normal;
+  --t-btn-weight: 500;
+  --t-btn-image: none;
+  --t-btn-shadow: 0 0 #0000;
+  --t-btn-hover: linear-gradient(#1f1f1f, #1f1f1f);
+  --t-ghost-edge: rgba(255, 255, 255, 0.8);
+  --t-ghost-ink: #000000;
+  --t-ghost-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 10px 24px -14px rgb(20 24 28 / 0.3);
+  --t-row-btn: #ffffff;
+  --t-row-btn-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.07);
+  --t-switch-on: #000000;
+  --t-switch-knob: #ffffff;
+  --t-danger: #e5352b;
+  --t-danger-ink: #ffffff;
+  --t-danger-shadow: 0 0 #0000;
+
+  /* Tabs, pills, notices */
+  --t-tab-line: #000000;
+  --t-tab-radius: 150px;
+  --t-tab-track: rgba(0, 0, 0, 0.05);
+  --t-tab-on: #ffffff;
+  --t-tab-on-ink: #000000;
+  --t-tab-on-shadow: 0 4px 10px -6px rgb(20 24 28 / 0.2);
+  --t-chip-ring: inset 0 0 0 1px color-mix(in srgb, currentColor 18%, transparent);
+  --t-chip-ok: #e2f5e8;
+  --t-chip-ok-ink: #17803a;
+  --t-chip-warn: #fff1d2;
+  --t-chip-warn-ink: #8a5a00;
+  --t-chip-danger: #ffe4e4;
+  --t-chip-danger-ink: #b81f2c;
+  --t-chip-info: #f0f0f0;
+  --t-chip-info-ink: #494947;
+  --t-notice-ring: inset 0 0 0 1px rgba(255, 255, 255, 0.9);
+
+  /* The rail (frosted) and the admin bar */
+  --t-rail-bg: transparent;
+  --t-rail-edge: transparent;
+  --t-rail-radius: 28px;
+  --t-rail-shadow: 0 10px 24px -14px rgb(20 24 28 / 0.3);
+  --t-rail-ink: #494947;
+  --t-rail-hover: rgba(0, 0, 0, 0.05);
+  --t-rail-hover-ink: #000000;
+  --t-rail-rule: rgba(0, 0, 0, 0.1);
+  --t-rail-item-radius: 14px;
+  --t-rail-active: #000000;
+  --t-rail-active-ink: #ffffff;
+  --t-rail-active-shadow: 0 0 #0000;
+  --t-admin-rail-edge: #000000;
+  --t-admin-active: #ffffff;
+  --t-admin-active-ink: #000000;
+  --t-admin-bar-edge: 0 0 #0000;
+  --t-admin-badge: #e5352b;
+  --t-admin-badge-ink: #ffffff;
+}
+
+/* Fields are white, not the grey control colour: on clear glass a grey field reads as disabled. */
+[data-app-theme="apiway"]:not([data-theme="dark"]) .app-input {
+  background-color: var(--t-field-bg);
+}
