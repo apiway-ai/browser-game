@@ -43,6 +43,11 @@ The folder carries the Apiway MCP config for Claude Code, Cursor, VS Code / Copi
 Roo Code, Kilo Code, Kiro, Zed, Continue, OpenCode and Crush — open it and allow `apiway`. Any other agent: see
 `AGENTS.md` → «Connect Apiway to your agent».
 
+## Hosting on Apiway
+
+Hosting, a Postgres database, an address and your own domain in one command, free to start:
+https://apiway.ai/go/template/browser-game
+
 ## Self-hosting
 
 - Set `DATABASE_URL` to your Postgres (required in production); migrations run by themselves on start.

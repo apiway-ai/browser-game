@@ -70,7 +70,7 @@ split.
 ## Apiway SDK — `apiway-kit/sdk`
 
 Ready-made, server side, nothing to set up. Always there, billed to the owner's credits: one email to
-one person (`apiway.email.send`), an SMS (`apiway.sms.send`), text and images from AI (`apiway.ai.text`,
+one person (`apiway.email.send`; a newsletter to the app's own subscribers is `apiway.email.campaign`, with the owner's yes), an SMS (`apiway.sms.send`), text and images from AI (`apiway.ai.text`,
 `apiway.ai.image`; pass `label: "reply-bot"` so the owner sees spend per function, and treat the error code
 `app_ai_limit` — the owner's monthly AI limit for this app — as a quiet line, never a retry), a product
 photoshoot from one photo and a Reel from the shots (`apiway.ai.photoshoot`, `apiway.ai.reel`), one 5 or 10 s clip

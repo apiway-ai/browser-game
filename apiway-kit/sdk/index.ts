@@ -27,7 +27,9 @@ export class ApiwayError extends Error {
   }
 }
 
-export type ApiwayScope = "mail.threads" | "tasks" | "notify" | "connectors.read" | "apps.connect" | "accounts.read" | "email.send" | "email.subscribe" | "sms.send" | "ai.text" | "ai.image" | "ai.photoshoot" | "ai.reel" | "ai.video" | "ai.carousel" | "ai.restyle" | "files" | "billing.test" | "instagram.dm" | "brand" | "leads" | "trialreels" | "channel" | "maps" | "blender";
+export type EmailCampaignStats = { id: string; subject: string; list: string; status: string; scheduledAt: string | null; sentAt: string | null; recipients: number; delivered: number; opened: number; clicked: number; bounced: number; unsubscribed: number; complaints: number; error: string | null };
+
+export type ApiwayScope = "mail.threads" | "tasks" | "notify" | "connectors.read" | "apps.connect" | "accounts.read" | "email.send" | "email.subscribe" | "email.campaign" | "ads.leads" | "sms.send" | "ai.text" | "ai.image" | "ai.photoshoot" | "ai.reel" | "ai.video" | "ai.carousel" | "ai.restyle" | "files" | "billing.test" | "instagram.dm" | "brand" | "leads" | "trialreels" | "channel" | "maps" | "blender";
 
 export type MailThread = {
   threadId: string;
@@ -161,7 +163,7 @@ export const apiway = {
    * Ask the owner for one piece of their data, with one plain line on why ("to show the emails with the
    * client on the deal card"). Returns true when it is already allowed. Never throws.
    */
-  async ask(scope: "mail.threads" | "tasks" | "notify" | "connectors.read" | "apps.connect" | "accounts.read" | "instagram.dm", why: string): Promise<boolean> {
+  async ask(scope: "email.campaign" | "ads.leads" | "mail.threads" | "tasks" | "notify" | "connectors.read" | "apps.connect" | "accounts.read" | "instagram.dm", why: string): Promise<boolean> {
     if (!config()) return false;
     const r = await call<{ granted: boolean }>("POST", "access", { scope, reason: why }).catch(() => ({ granted: false }));
     if (r.granted) scopesCache = null;
@@ -225,6 +227,20 @@ export const apiway = {
      */
     async subscribe(input: { email: string; name?: string; phone?: string; source?: string; list?: string; marketingConsent: boolean }): Promise<{ contactId: string; subscribed: boolean }> {
       return call("POST", "email/subscribe", input);
+    },
+    /**
+     * A newsletter to a list this app filled with `subscribe` (default "Website requests — <app name>"), sent by
+     * Apiway's email marketing from the owner's sending address: unsubscribe, bounces and the mailing address
+     * are Apiway's. `html` must contain {{unsubscribe_url}}; merge tags like {{first_name|there}} work.
+     * `sendAt` (ISO) schedules it; without it the letter starts within a minute. Needs the owner's yes once
+     * (`ask("email.campaign", …)`). Also shows in the owner's Email Marketing → Campaigns.
+     */
+    async campaign(input: { subject: string; html: string; preheader?: string; fromName?: string; list?: string; sendAt?: string }): Promise<{ id: string; status: string; scheduledAt: string }> {
+      return (await call<{ campaign: { id: string; status: string; scheduledAt: string } }>("POST", "email/campaigns", input)).campaign;
+    },
+    /** This app's lists (subscribed counts) and the newsletters sent to them, newest first, with their numbers. */
+    async campaigns(): Promise<{ lists: { name: string; subscribed: number }[]; campaigns: EmailCampaignStats[] }> {
+      return call("GET", "email/campaigns");
     },
   },
 
@@ -489,6 +505,14 @@ export const apiway = {
     async send(input: { to: string; text: string; buttons?: { title: string; url?: string; payload?: string }[] }): Promise<{ sent: true }> {
       return call("POST", "instagram/send", input);
     },
+    /**
+     * Answer one comment (event "comment" at /webhooks/instagram, `comment.id`): `text` privately in Direct — once per
+     * comment, within 7 days (Meta's rule) — and/or `publicText` under the comment. Up to 3 buttons on the private one.
+     * When the person answers the private message, it comes as an ordinary DM event.
+     */
+    async commentReply(input: { commentId: string; text?: string; publicText?: string; buttons?: { title: string; url?: string; payload?: string }[] }): Promise<{ sent: true; private: boolean; public: boolean }> {
+      return call("POST", "instagram/comment-reply", input);
+    },
   },
 
   /**
@@ -518,10 +542,10 @@ export const apiway = {
   },
 
   /**
-   * True when a request to `/webhooks/instagram` or `/webhooks/telegram` came from Apiway (the Instagram
-   * gateway, the Apiway test bot). Checked locally against a secret derived from this app's key.
+   * True when a request to `/webhooks/instagram`, `/webhooks/telegram` or `/webhooks/leads` came from Apiway (the
+   * Instagram gateway, the Apiway test bot, Lead Transfer). Checked locally against a secret derived from this app's key.
    */
-  fromApiway(request: Request, channel: "instagram" | "telegram"): boolean {
+  fromApiway(request: Request, channel: "instagram" | "telegram" | "leads"): boolean {
     const token = process.env.APIWAY_APP_TOKEN;
     const header = request.headers.get(channel === "telegram" ? "x-telegram-bot-api-secret-token" : "x-apiway-channel-secret");
     if (!token || !header) return false;

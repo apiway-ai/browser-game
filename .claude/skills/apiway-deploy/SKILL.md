@@ -42,4 +42,4 @@ project's root, or send files with `edit_app_files`) → `finish_preview_update`
 - Files on the app's disk are wiped by every version: keep them in the database or object storage.
 - The preview is private to its owner; a plain request gets the sign-in page. See a page: `npx -y apiway screenshot /`.
 
-Docs: https://apiway.ai/docs/app-factory/deploy-with-cli
+Docs: https://apiway.ai/go/template/browser-game?to=/docs/app-factory/deploy-with-cli

@@ -34,7 +34,7 @@ Publish anywhere. Easiest: `npx -y apiway deploy` — hosting, database and addr
 - Secrets: `npx -y apiway env push .env` — `.env` itself never goes into git or the upload.
 - `--publish` puts it live; without it you get a private preview. The CLI keeps the app's id in `apiway.json` —
   commit that file after the first deploy.
-- Docs: https://apiway.ai/docs/app-factory/deploy-with-cli
+- Docs: https://apiway.ai/go/template/browser-game?to=/docs/app-factory/deploy-with-cli
 - The skill `.claude/skills/apiway-deploy` (also in `.agents/skills/`) has the details and what makes a first deploy fail.
 
 Elsewhere: any host that runs a `Dockerfile` or `npm run build && npm start`, with `DATABASE_URL` set to a Postgres.
